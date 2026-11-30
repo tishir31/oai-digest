@@ -1,1 +1,58 @@
-[]
+[
+  {
+    "headline": "Oracle Says It Has Completed Funding to Fulfil OpenAI Deal",
+    "date": "2026-11-23",
+    "url": "https://www.theinformation.com/briefings/oracle-says-completed-funding-fulfil-openai-deal",
+    "source_name": "The Information",
+    "source_type": "tech_press",
+    "category": "Partnerships & Deals",
+    "raw_snippet": "Oracle announced it had 'secured all the funding we need to fulfil our contract with OpenAI,' implying it raised $20 billion in additional equity and debt. The statement, posted on X, appeared designed to preempt reports questioning Oracle's finances. Oracle shares fell 8.5% on the day amid a broader AI stock selloff.",
+    "confidence": "high",
+    "gmail_sourced": true,
+    "passes_seen": [
+      3
+    ],
+    "curated": true,
+    "rank_within_category": 2,
+    "staleness_flag": false,
+    "corroboration_count": 1,
+    "corroborating_urls": [],
+    "curator_notes": "Oracle funding confirmation + 8.5% stock drop in same day. Directly relevant to Stargate viability assessment.",
+    "verified": true,
+    "url_status": 403,
+    "freshness_status": "new",
+    "historical_match": null,
+    "verification_notes": "URL returned proxy-blocked (equivalent to 403) \u2014 cloud proxy blocks outbound HTTP to news sites, manual verification recommended",
+    "post_check_failed": true,
+    "post_check_reason": "Staleness signals: Contains 'completed'",
+    "rejection_reason": "Post-check: likely continuation of older story. Contains 'completed'"
+  },
+  {
+    "headline": "Sam Altman to Appear at AWS re:Invent as OpenAI Deepens Amazon Cloud Partnership",
+    "date": "2026-11-29",
+    "url": "https://www.techtimes.com/articles/331811/20261130/aws-reinvent-2026-starts-monday-sam-altman-joins-ceo-keynote-openai-holds-2-gw-aws-chip-deal.htm",
+    "source_name": "TechTimes",
+    "source_type": "tech_press",
+    "category": "Partnerships & Deals",
+    "raw_snippet": "Sam Altman is scheduled to appear at the AWS re:Invent CEO keynote on December 1 in Las Vegas, underscoring OpenAI's deepening relationship with Amazon Web Services. The appearance comes against the backdrop of OpenAI's $50 billion AWS deal announced in February 2026, which committed OpenAI to 2 GW of Trainium chip capacity over eight years and made AWS the exclusive cloud distributor for OpenAI's Frontier enterprise platform.",
+    "confidence": "medium",
+    "gmail_sourced": false,
+    "passes_seen": [
+      1
+    ],
+    "curated": true,
+    "rank_within_category": 5,
+    "staleness_flag": false,
+    "corroboration_count": 1,
+    "corroborating_urls": [],
+    "curator_notes": "Signals deepening AWS relationship. Keynote appearance is a leading indicator of partnership announcements. Context on $50B deal useful for IB.",
+    "verified": true,
+    "url_status": 403,
+    "freshness_status": "new",
+    "historical_match": null,
+    "verification_notes": "URL returned proxy-blocked (equivalent to 403) \u2014 cloud proxy blocks outbound HTTP to news sites, manual verification recommended",
+    "post_check_failed": true,
+    "post_check_reason": "Staleness signals: Contains 'announced in'; Origin date reference: 'announced in february'",
+    "rejection_reason": "Post-check: likely continuation of older story. Contains 'announced in'; Origin date reference: 'announced in february'"
+  }
+]

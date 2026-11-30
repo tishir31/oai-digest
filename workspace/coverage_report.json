@@ -1,22 +1,23 @@
 {
   "verdict": "sufficient",
-  "curated_count": 23,
+  "curated_count": 20,
   "coverage_floor": 7,
-  "categories_covered": 6,
+  "categories_covered": 5,
   "category_counts": {
-    "Earnings / Financials / Fundraising": 3,
-    "Product Launches & Updates": 6,
-    "Partnerships & Deals": 2,
-    "Regulatory & Policy": 8,
-    "Key Hires / Departures": 2,
-    "Technical Research / Model Releases": 2
+    "Regulatory & Policy": 6,
+    "Partnerships & Deals": 5,
+    "Earnings / Financials / Fundraising": 2,
+    "Product Launches & Updates": 4,
+    "Technical Research / Model Releases": 3
   },
-  "empty_categories": [],
+  "empty_categories": [
+    "Key Hires / Departures"
+  ],
   "thin_categories": [],
   "cut_summary": {
-    "clustering": 2,
-    "quality": 1,
-    "other": 12
+    "clustering": 0,
+    "quality": 4,
+    "other": 17
   },
   "backfill_instructions": null
 }
