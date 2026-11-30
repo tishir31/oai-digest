@@ -496,5 +496,93 @@
         "high_total": 44
       }
     }
+  },
+  {
+    "run_id": "run_20261130T163439",
+    "run_date": "2026-11-30T16:34:39.797495",
+    "steps": {
+      "reporter": {
+        "items_produced": 41,
+        "confidence_breakdown": {
+          "high": 27,
+          "medium": 14,
+          "low": 0
+        },
+        "source_type_counts": {
+          "tech_press": 22,
+          "other": 3,
+          "official_blog": 6,
+          "press_release": 1,
+          "wire_service": 8,
+          "developer_docs": 1
+        },
+        "gmail_sourced_count": 10
+      },
+      "curator": {
+        "items_in": 41,
+        "items_kept": 20,
+        "items_cut": 21,
+        "cut_reasons": {
+          "Duplicate of 9to5Mac GPT-6.2 Sol rollout story \u2014 same event, same date, less detail": 1,
+          "Date outside target week (Nov 22); same story covered by The Information briefing dated Nov 23": 1,
+          "Date outside target week (Nov 18)": 2,
+          "Date outside target week (Nov 18); duplicate of DealBook IPO story above": 1,
+          "Date outside target week (Nov 17)": 3,
+          "Date outside target week (Nov 16)": 1,
+          "Date outside target week (Nov 16); duplicate of Al Jazeera CA AG story": 1,
+          "Date outside target week (Nov 15)": 1,
+          "Date outside target week (Nov 13)": 1,
+          "Date outside target week (Nov 12)": 1,
+          "Date outside target week (Nov 12); source is plaintiff law firm (not independent news)": 1,
+          "Date outside target week (Nov 6)": 1,
+          "Date outside target week (Nov 6); duplicate of Bloomberg $11B funding story": 1,
+          "Date outside target week (Nov 5)": 1,
+          "Date outside target week (Nov 3)": 2,
+          "Date outside target week (Oct 15)": 1,
+          "Date outside target week (Oct 14)": 1
+        },
+        "source_diversity_warning": "75% of curated items sourced from tech_press. Only 1 official_blog item. Heavy reliance on The Information (6 items). Consider supplementing with more wire service and official sources in future runs.",
+        "items_with_corroboration_2plus": 4
+      },
+      "coverage_auditor": {
+        "verdict": "sufficient",
+        "curated_count": 20,
+        "coverage_floor": 7,
+        "empty_categories": [
+          "Key Hires / Departures"
+        ],
+        "thin_categories": []
+      },
+      "backfill_reporter": {
+        "ran": false,
+        "items_found": 0,
+        "backfill_sourced_count": 0
+      },
+      "fact_checker": {
+        "items_in": 20,
+        "items_verified": 18,
+        "items_rejected": 2,
+        "rejection_reasons": [
+          "Post-check: likely continuation of older story. Contains 'completed'",
+          "Post-check: likely continuation of older story. Contains 'announced in'; Origin date reference: 'announced in february'"
+        ],
+        "url_200_count": 0,
+        "url_403_count": 18,
+        "url_other_count": 0
+      },
+      "editor_in_chief": {
+        "items_in_digest": 18,
+        "historical_dedup_check_run": true
+      },
+      "gap_checker": {
+        "ran": true,
+        "items_found": 0
+      },
+      "confidence_calibration": {
+        "ran": true,
+        "well_calibrated": false,
+        "high_total": 27
+      }
+    }
   }
 ]
