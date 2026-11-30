@@ -818,5 +818,149 @@
     "source_name": "Bloomberg",
     "category": "Earnings / Financials / Fundraising",
     "digest_week": "2026-10-05 to 2026-10-11"
+  },
+  {
+    "headline": "Banks Offload Stargate New Mexico (Project Jupiter) Debt at Steep Discount",
+    "date": "2026-11-23",
+    "url": "https://www.bisnow.com/news/national/data-center-capital-markets/hsbc-sells-300m-of-data-center-debt-at-steep-discount",
+    "source_name": "Bisnow",
+    "category": "Earnings / Financials / Fundraising",
+    "digest_week": "2026-11-23 to 2026-11-29"
+  },
+  {
+    "headline": "OpenAI Revenue Run Rate Approaches $70 Billion Annualized by Late 2026",
+    "date": "2026-11-23",
+    "url": "https://the-decoder.com/openai-revenue-keeps-surging-as-company-seeks-30-billion-in-fresh-capital/",
+    "source_name": "The Decoder (citing Bloomberg, Axios, FT)",
+    "category": "Earnings / Financials / Fundraising",
+    "digest_week": "2026-11-23 to 2026-11-29"
+  },
+  {
+    "headline": "OpenAI Rolls GPT-6.2 Sol Into ChatGPT, Sets December 23 Retirement for GPT-5.6 Sol and Terra",
+    "date": "2026-11-23",
+    "url": "https://9to5mac.com/?p=1080945",
+    "source_name": "9to5Mac",
+    "category": "Product Launches & Updates",
+    "digest_week": "2026-11-23 to 2026-11-29"
+  },
+  {
+    "headline": "Sam Altman Announces Private Inference Alpha Testing With Select Customers",
+    "date": "2026-11-25",
+    "url": "https://news.sulat.com/2026/11/26/openai-private-inference/",
+    "source_name": "Sulat AI & Tech News",
+    "category": "Product Launches & Updates",
+    "digest_week": "2026-11-23 to 2026-11-29"
+  },
+  {
+    "headline": "OpenAI Developing 'Athena' Data Management Platform to Improve Enterprise Agent Accuracy",
+    "date": "2026-11-24",
+    "url": "https://www.theinformation.com/articles/openai-preps-athena-data-tool-make-agents-more-accurate",
+    "source_name": "The Information",
+    "category": "Product Launches & Updates",
+    "digest_week": "2026-11-23 to 2026-11-29"
+  },
+  {
+    "headline": "OpenAI's Cybersecurity Business Push: Daybreak Program Signs JPMorgan, Visa, Expedia",
+    "date": "2026-11-24",
+    "url": "https://www.theinformation.com/articles/openai-roadmap-making-cyber-bigger-than-coding",
+    "source_name": "The Information",
+    "category": "Product Launches & Updates",
+    "digest_week": "2026-11-23 to 2026-11-29"
+  },
+  {
+    "headline": "Texas Regulators Approve 2.58GW Gas Plant Expansion for Stargate Frontier Campus",
+    "date": "2026-11-27",
+    "url": "https://www.enr.com/articles/64406-texas-authorizes-10-block-258-gw-power-plant-for-ai-campus",
+    "source_name": "ENR (Engineering News-Record)",
+    "category": "Partnerships & Deals",
+    "digest_week": "2026-11-23 to 2026-11-29"
+  },
+  {
+    "headline": "Cisco and OpenAI Launch Shirudo, Open-Source Agentic AI Security Project",
+    "date": "2026-11-23",
+    "url": "https://www.morningstar.com/news/pr-newswire/20261123sf04930/cisco-and-openai-launch-shirudo-a-new-project-to-safeguard-agentic-ai",
+    "source_name": "PR Newswire / Morningstar",
+    "category": "Partnerships & Deals",
+    "digest_week": "2026-11-23 to 2026-11-29"
+  },
+  {
+    "headline": "OpenAI Explored $5 Billion-Plus Acquisition of Goodfire, an AI Interpretability Startup",
+    "date": "2026-11-24",
+    "url": "https://www.theinformation.com/articles/openai-explored-5-billion-plus-acquisition-startup-decodes-ai-thinks",
+    "source_name": "The Information",
+    "category": "Partnerships & Deals",
+    "digest_week": "2026-11-23 to 2026-11-29"
+  },
+  {
+    "headline": "OpenAI Countersues Apple, Alleging Trade-Secret Theft and Supplier Interference",
+    "date": "2026-11-27",
+    "url": "https://www.cnn.com/2026/11/27/tech/openai-apple-countersuit",
+    "source_name": "CNN",
+    "category": "Regulatory & Policy",
+    "digest_week": "2026-11-23 to 2026-11-29"
+  },
+  {
+    "headline": "News Publishers and OpenAI File Dueling Summary Judgment Replies in Landmark Copyright Case",
+    "date": "2026-11-25",
+    "url": "https://www.mlex.com/mlex/intellectual-property/articles/2558789",
+    "source_name": "MLex",
+    "category": "Regulatory & Policy",
+    "digest_week": "2026-11-23 to 2026-11-29"
+  },
+  {
+    "headline": "OpenAI Chief Scientist Pachocki Calls for Industry Agreement on AI Development Limits",
+    "date": "2026-11-23",
+    "url": "https://www.theinformation.com/briefings/openai-calls-leading-ai-firms-agree-ai-development-limits",
+    "source_name": "The Information",
+    "category": "Regulatory & Policy",
+    "digest_week": "2026-11-23 to 2026-11-29"
+  },
+  {
+    "headline": "Sam Altman and Greg Brockman Speak at NYT DealBook Summit on AI Alignment",
+    "date": "2026-11-23",
+    "url": "https://www.nytimes.com/live/2026/11/23/business/dealbook-summit",
+    "source_name": "New York Times",
+    "category": "Regulatory & Policy",
+    "digest_week": "2026-11-23 to 2026-11-29"
+  },
+  {
+    "headline": "Prosecutors Say Ex-OpenAI Engineer Likely Captured Trade Secrets via Hidden Conference Room Bug",
+    "date": "2026-11-23",
+    "url": "https://www.bloomberg.com/news/articles/2026-11-23/openai-staffer-likely-captured-secrets-on-hidden-bug-us-says",
+    "source_name": "Bloomberg",
+    "category": "Regulatory & Policy",
+    "digest_week": "2026-11-23 to 2026-11-29"
+  },
+  {
+    "headline": "Judge Orders Former OpenAI Engineer Released on $1 Million Bond in Espionage Case",
+    "date": "2026-11-24",
+    "url": "https://www.foxbusiness.com/fox-news-tech/saudi-national-accused-bugging-openai-executive-conference-room-freed-1m-bond-report",
+    "source_name": "Fox Business",
+    "category": "Regulatory & Policy",
+    "digest_week": "2026-11-23 to 2026-11-29"
+  },
+  {
+    "headline": "OpenAI Publishes GPT-6 Protein Design Preprint With Lab-Validated Binding Results",
+    "date": "2026-11-24",
+    "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/",
+    "source_name": "OpenAI",
+    "category": "Technical Research / Model Releases",
+    "digest_week": "2026-11-23 to 2026-11-29"
+  },
+  {
+    "headline": "METR Report: GPT-6 Astra Can Outperform Humans at Week-Length Tasks",
+    "date": "2026-11-23",
+    "url": "https://www.theinformation.com/briefings/ais-can-now-outperform-humans-week-length-tasks-ai-nonprofit-finds",
+    "source_name": "The Information",
+    "category": "Technical Research / Model Releases",
+    "digest_week": "2026-11-23 to 2026-11-29"
+  },
+  {
+    "headline": "GPT-6.2 Astra Takes Top Spot in SemiAnalysis GDPx Benchmark Evaluation",
+    "date": "2026-11-26",
+    "url": "https://semianalysis.com/2026/11/26/evaluating-recent-model-releases-on-gdpx/",
+    "source_name": "SemiAnalysis",
+    "category": "Technical Research / Model Releases",
+    "digest_week": "2026-11-23 to 2026-11-29"
   }
 ]
