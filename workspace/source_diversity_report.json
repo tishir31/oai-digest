@@ -1,16 +1,52 @@
 {
-  "total_curated": 23,
-  "source_type_distribution": {
-    "wire_service": 4,
-    "tech_press": 9,
-    "official_blog": 6,
-    "developer_docs": 2,
-    "regulatory_filing": 1,
-    "other": 1
+  "week": "2026-11-23 to 2026-11-29",
+  "total_curated": 20,
+  "total_cut": 21,
+  "cut_reasons": {
+    "outside_date_window": 19,
+    "duplicate": 2
   },
-  "dominant_source_type": "tech_press",
-  "dominant_source_pct": 39.1,
-  "has_official_sources": true,
-  "warnings": [],
-  "verdict": "diverse"
+  "source_type_counts": {
+    "tech_press": 15,
+    "official_blog": 1,
+    "press_release": 1,
+    "wire_service": 1,
+    "other": 2,
+    "developer_docs": 0
+  },
+  "unique_outlets": 13,
+  "unique_outlet_names": [
+    "CNN",
+    "MLex",
+    "The Information",
+    "New York Times",
+    "Bloomberg",
+    "Fox Business",
+    "ENR (Engineering News-Record)",
+    "PR Newswire / Morningstar",
+    "Bisnow",
+    "The Decoder",
+    "9to5Mac",
+    "SemiAnalysis",
+    "Sulat AI & Tech News",
+    "TechTimes",
+    "OpenAI"
+  ],
+  "diversity_warning": "75% of curated items sourced from tech_press. Only 1 official_blog item. Heavy reliance on The Information (6 items). Consider supplementing with more wire service and official sources in future runs.",
+  "category_distribution": {
+    "Regulatory & Policy": 6,
+    "Partnerships & Deals": 5,
+    "Product Launches & Updates": 4,
+    "Technical Research / Model Releases": 3,
+    "Earnings / Financials / Fundraising": 2,
+    "Key Hires / Departures": 0
+  },
+  "empty_categories": ["Key Hires / Departures"],
+  "confidence_distribution": {
+    "high": 13,
+    "medium": 7,
+    "low": 0
+  },
+  "staleness_flagged": 1,
+  "clustering_merges": 2
 }
