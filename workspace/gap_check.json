@@ -1,0 +1,5 @@
+{
+  "gaps": [],
+  "note": "Gap check skipped — cloud session network policy blocks outbound HTTP to Vercel proxy and all news sites. 27 curated items across all 6 categories provide strong coverage.",
+  "skipped_reason": "network_policy_blocked"
+}

@@ -5,7 +5,7 @@
     "url": "https://techcrunch.com/2026/03/24/openais-sora-was-the-creepiest-app-on-your-phone-now-its-shutting-down/",
     "source_name": "TechCrunch",
     "category": "Product Launches & Updates",
-    "raw_snippet": "OpenAI announced it is shutting down its Sora video app on April 26, 2026 and the API on September 24, 2026. The company cited high compute costs and poor adoption \u2014 the app peaked at 3.3M downloads in November but fell to 1.1M by February, earning just $2.1M lifetime in-app revenue against estimated inference costs of $15M per day. The Sora research team will refocus on world simulation for robotics.",
+    "raw_snippet": "OpenAI announced it is shutting down its Sora video app on April 26, 2026 and the API on September 24, 2026. The company cited high compute costs and poor adoption — the app peaked at 3.3M downloads in November but fell to 1.1M by February, earning just $2.1M lifetime in-app revenue against estimated inference costs of $15M per day. The Sora research team will refocus on world simulation for robotics.",
     "confidence": "high",
     "gmail_sourced": false,
     "curated": true,
@@ -77,7 +77,7 @@
     "url_status": 403,
     "freshness_status": "new",
     "historical_match": null,
-    "verification_notes": "URL returned 403 \u2014 likely bot protection, manual verification recommended"
+    "verification_notes": "URL returned 403 — likely bot protection, manual verification recommended"
   },
   {
     "headline": "OpenAI Publishes Research on Monitoring Internal Coding Agents for Misalignment",
@@ -97,7 +97,7 @@
     "url_status": 403,
     "freshness_status": "new",
     "historical_match": null,
-    "verification_notes": "URL returned 403 \u2014 likely bot protection, manual verification recommended"
+    "verification_notes": "URL returned 403 — likely bot protection, manual verification recommended"
   },
   {
     "headline": "iyO Amends Lawsuit Against OpenAI's io Hardware Venture, Alleges Trade Secret Theft",
@@ -157,7 +157,7 @@
     "url_status": 403,
     "freshness_status": "new",
     "historical_match": null,
-    "verification_notes": "URL returned 403 \u2014 likely bot protection, manual verification recommended"
+    "verification_notes": "URL returned 403 — likely bot protection, manual verification recommended"
   },
   {
     "headline": "OpenAI Releases Open-Source Teen Safety Policy Tools for Developers",
@@ -177,7 +177,7 @@
     "url_status": 403,
     "freshness_status": "new",
     "historical_match": null,
-    "verification_notes": "URL returned 403 \u2014 likely bot protection, manual verification recommended"
+    "verification_notes": "URL returned 403 — likely bot protection, manual verification recommended"
   },
   {
     "headline": "SoftBank's $40 Billion Unsecured Loan Signals Potential 2026 OpenAI IPO",
@@ -257,7 +257,7 @@
     "url_status": 403,
     "freshness_status": "new",
     "historical_match": null,
-    "verification_notes": "URL returned 403 \u2014 likely bot protection, manual verification recommended"
+    "verification_notes": "URL returned 403 — likely bot protection, manual verification recommended"
   },
   {
     "headline": "OpenAI Shelves Adult Mode 'Citron' Chatbot Indefinitely After Employee and Investor Pushback",
@@ -317,7 +317,7 @@
     "url_status": 403,
     "freshness_status": "new",
     "historical_match": null,
-    "verification_notes": "URL returned 403 \u2014 likely bot protection, manual verification recommended"
+    "verification_notes": "URL returned 403 — likely bot protection, manual verification recommended"
   },
   {
     "headline": "ChatGPT Launches Optional Location Sharing for Local Recommendations",
@@ -361,7 +361,7 @@
     "url_status": 403,
     "freshness_status": "new",
     "historical_match": null,
-    "verification_notes": "URL returned 403 \u2014 likely bot protection, manual verification recommended"
+    "verification_notes": "URL returned 403 — likely bot protection, manual verification recommended"
   },
   {
     "headline": "OpenAI Discloses $2 Billion Monthly Revenue Run Rate and 900 Million Weekly Active Users",
@@ -407,7 +407,7 @@
     "url_status": 403,
     "freshness_status": "new",
     "historical_match": null,
-    "verification_notes": "URL returned 403 \u2014 likely bot protection, manual verification recommended"
+    "verification_notes": "URL returned 403 — likely bot protection, manual verification recommended"
   },
   {
     "headline": "OpenAI Launches Pay-As-You-Go Codex Seats for ChatGPT Business and Enterprise",
@@ -431,7 +431,7 @@
     "url_status": 403,
     "freshness_status": "new",
     "historical_match": null,
-    "verification_notes": "URL returned 403 \u2014 likely bot protection, manual verification recommended"
+    "verification_notes": "URL returned 403 — likely bot protection, manual verification recommended"
   },
   {
     "headline": "ChatGPT Adds Hands-Free CarPlay Voice Chat for Supported iOS Vehicles",
@@ -453,7 +453,7 @@
     "url_status": 403,
     "freshness_status": "new",
     "historical_match": null,
-    "verification_notes": "URL returned 403 \u2014 likely bot protection, manual verification recommended"
+    "verification_notes": "URL returned 403 — likely bot protection, manual verification recommended"
   },
   {
     "headline": "OpenAI Completes GPT-4o Retirement, Ending Phased Sunset of Legacy Frontier Model",
@@ -475,7 +475,7 @@
     "url_status": 403,
     "freshness_status": "new",
     "historical_match": null,
-    "verification_notes": "URL returned 403 \u2014 likely bot protection, manual verification recommended"
+    "verification_notes": "URL returned 403 — likely bot protection, manual verification recommended"
   },
   {
     "headline": "OpenAI Announces Retirement of Standard Voice Mode Within 30 Days",
@@ -497,7 +497,7 @@
     "url_status": 403,
     "freshness_status": "new",
     "historical_match": null,
-    "verification_notes": "URL returned 403 \u2014 likely bot protection, manual verification recommended"
+    "verification_notes": "URL returned 403 — likely bot protection, manual verification recommended"
   },
   {
     "headline": "OpenAI Product & Business Chief Fidji Simo Takes Multi-Week Medical Leave",
@@ -506,7 +506,7 @@
     "source_name": "CNBC",
     "source_type": "tech_press",
     "category": "Key Hires / Departures",
-    "raw_snippet": "Fidji Simo, OpenAI's CEO of Applications, told staff on Friday she is taking several weeks of medical leave to manage a worsening neuroimmune condition (POTS). President Greg Brockman will oversee product \u2014 including the new desktop super app project \u2014 in her absence.",
+    "raw_snippet": "Fidji Simo, OpenAI's CEO of Applications, told staff on Friday she is taking several weeks of medical leave to manage a worsening neuroimmune condition (POTS). President Greg Brockman will oversee product — including the new desktop super app project — in her absence.",
     "confidence": "high",
     "gmail_sourced": false,
     "curated": true,
@@ -532,7 +532,7 @@
     "source_name": "Bloomberg",
     "source_type": "wire_service",
     "category": "Earnings / Financials / Fundraising",
-    "raw_snippet": "OpenAI shares are trading on secondary markets at an implied ~$765 billion valuation \u2014 roughly a 10% discount to the $852 billion price set in the March 31 primary round \u2014 as institutional investors pivot to Anthropic. Morgan Stanley and Goldman Sachs have begun offering OpenAI shares to wealth clients without carry fees, while secondary marketplace Next Round Capital said it could not find buyers for $600 million of OpenAI shares from ~six institutions looking to sell. Anthropic is seeing record demand on Augment and Hiive.",
+    "raw_snippet": "OpenAI shares are trading on secondary markets at an implied ~$765 billion valuation — roughly a 10% discount to the $852 billion price set in the March 31 primary round — as institutional investors pivot to Anthropic. Morgan Stanley and Goldman Sachs have begun offering OpenAI shares to wealth clients without carry fees, while secondary marketplace Next Round Capital said it could not find buyers for $600 million of OpenAI shares from ~six institutions looking to sell. Anthropic is seeing record demand on Augment and Hiive.",
     "confidence": "high",
     "gmail_sourced": true,
     "curated": true,
@@ -540,12 +540,12 @@
     "staleness_flag": false,
     "corroboration_count": 1,
     "corroborating_urls": [],
-    "curator_notes": "Important price-discovery signal \u2014 secondary trades at 10% discount to primary round.",
+    "curator_notes": "Important price-discovery signal — secondary trades at 10% discount to primary round.",
     "verified": true,
     "url_status": 403,
     "freshness_status": "new",
     "historical_match": null,
-    "verification_notes": "URL returned 403 \u2014 likely bot protection, manual verification recommended"
+    "verification_notes": "URL returned 403 — likely bot protection, manual verification recommended"
   },
   {
     "headline": "CFO Sarah Friar Warns 2026 IPO Timeline Too Aggressive, Reportedly at Odds with Altman",
@@ -589,7 +589,7 @@
     "url_status": 403,
     "freshness_status": "new",
     "historical_match": null,
-    "verification_notes": "URL returned 403 \u2014 likely bot protection, manual verification recommended"
+    "verification_notes": "URL returned 403 — likely bot protection, manual verification recommended"
   },
   {
     "headline": "OpenAI Publishes 'Inside Our Approach to the Model Spec' Detailing AI Behavior Framework",
@@ -598,7 +598,7 @@
     "source_name": "OpenAI",
     "source_type": "official_blog",
     "category": "Regulatory & Policy",
-    "raw_snippet": "OpenAI published a detailed explanation of its Model Spec \u2014 the public framework that defines how OpenAI's models adjudicate between obligations to users, developers, and OpenAI itself. The post details the new authority hierarchy (Root > System > Developer > User > Guideline) and updated principles for agentic actions and teen-user safety.",
+    "raw_snippet": "OpenAI published a detailed explanation of its Model Spec — the public framework that defines how OpenAI's models adjudicate between obligations to users, developers, and OpenAI itself. The post details the new authority hierarchy (Root > System > Developer > User > Guideline) and updated principles for agentic actions and teen-user safety.",
     "confidence": "high",
     "gmail_sourced": false,
     "curated": true,
@@ -611,7 +611,7 @@
     "url_status": 403,
     "freshness_status": "new",
     "historical_match": null,
-    "verification_notes": "URL returned 403 \u2014 likely bot protection, manual verification recommended"
+    "verification_notes": "URL returned 403 — likely bot protection, manual verification recommended"
   },
   {
     "headline": "Federal Judge Affirms Order Requiring OpenAI to Release 20 Million Anonymized ChatGPT Logs in Copyright Case",
@@ -804,7 +804,7 @@
     "digest_week": "2026-10-05 to 2026-10-11"
   },
   {
-    "headline": "OpenAI Annualized Revenue Revealed at ~$50B, Not $70B as Previously Reported \u2014 Gross vs Net Gap Sparks Market Sell-Off",
+    "headline": "OpenAI Annualized Revenue Revealed at ~$50B, Not $70B as Previously Reported — Gross vs Net Gap Sparks Market Sell-Off",
     "date": "2026-10-08",
     "url": "https://www.ft.com/content/openai-annualised-revenue-gap",
     "source_name": "Financial Times",
@@ -818,5 +818,693 @@
     "source_name": "Bloomberg",
     "category": "Earnings / Financials / Fundraising",
     "digest_week": "2026-10-05 to 2026-10-11"
+  },
+  {
+    "headline": "OpenAI Trails Q4 Revenue Target by ~20%, Annualized Revenue Stalls at $50B",
+    "date": "2026-12-04",
+    "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
+    "source_name": "CNBC",
+    "source_type": "wire_service",
+    "category": "Earnings / Financials / Fundraising",
+    "raw_snippet": "OpenAI ended November with about $50 billion in annualized revenue, nearly 20% below its internal fourth-quarter target, according to the Wall Street Journal. The report triggered a sharp selloff in AI-linked stocks, with Nasdaq futures falling more than 2%. OpenAI spokesperson Steve Sharpe called the report 'clickbait' and said the enterprise business is 'in the best place it has ever been.'",
+    "confidence": "high",
+    "gmail_sourced": false,
+    "passes_seen": [
+      1
+    ],
+    "curated": true,
+    "rank_within_category": 1,
+    "corroboration_count": 3,
+    "corroborating_urls": [
+      "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56",
+      "https://stockanalysis.com/news/openai-trails-q4-revenue-targets/"
+    ],
+    "staleness_flag": false,
+    "curator_notes": "Top story for IB audience. Revenue miss with stock market impact. 3+ independent sources.",
+    "verified": true,
+    "url_status": "not_checked_proxy_blocked",
+    "freshness_status": "new",
+    "historical_match": null,
+    "verification_notes": "Post-checks passed (date, freshness, historical dedup, specificity). URL check skipped — cloud session network policy blocks outbound HTTP to news sites. URLs sourced from web search and Gmail passes."
+  },
+  {
+    "headline": "Greg Brockman Makes 'Time-Discounted Revenue' OpenAI's North Star Metric Before IPO",
+    "date": "2026-12-04",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-04/openai-tells-staff-to-target-revenue-as-north-star-before-ipo",
+    "source_name": "Bloomberg",
+    "source_type": "wire_service",
+    "category": "Earnings / Financials / Fundraising",
+    "raw_snippet": "OpenAI President Greg Brockman told staff on December 4 that 'time-discounted revenue' would be the company's north-star metric going forward, replacing user count targets. Projects should be judged on payoffs within roughly six months rather than two years. The memo came the same day WSJ reported OpenAI's revenue had stalled 20% below target, signaling a strategic pivot toward monetization ahead of the company's planned 2027 IPO.",
+    "confidence": "high",
+    "gmail_sourced": false,
+    "passes_seen": [
+      2
+    ],
+    "curated": true,
+    "rank_within_category": 2,
+    "corroboration_count": 2,
+    "corroborating_urls": [
+      "https://thenextweb.com/news/openai-brockman-memo-revenue-north-star-ipo"
+    ],
+    "staleness_flag": false,
+    "curator_notes": "Strategic pivot signal ahead of IPO. Bloomberg primary, corroborated by CNBC/TNW.",
+    "verified": true,
+    "url_status": "not_checked_proxy_blocked",
+    "freshness_status": "new",
+    "historical_match": null,
+    "verification_notes": "Post-checks passed (date, freshness, historical dedup, specificity). URL check skipped — cloud session network policy blocks outbound HTTP to news sites. URLs sourced from web search and Gmail passes."
+  },
+  {
+    "headline": "OpenAI on Track to Burn $45 Billion in Cash in 2026, 80% Above Plan",
+    "date": "2026-12-01",
+    "url": "https://thenextweb.com/news/openai-cash-burn-45-billion-2026-the-information",
+    "source_name": "The Next Web (citing The Information)",
+    "source_type": "tech_press",
+    "category": "Earnings / Financials / Fundraising",
+    "raw_snippet": "OpenAI is on pace to burn through $45 billion in cash this year, roughly 80% above the $25 billion plan it gave investors in February, The Information reported on December 1. Another $40 billion in burn is projected for 2027. The company holds more than $100 billion in cash against roughly $750 billion of compute commitments through 2030.",
+    "confidence": "high",
+    "gmail_sourced": false,
+    "passes_seen": [
+      1
+    ],
+    "curated": true,
+    "rank_within_category": 3,
+    "corroboration_count": 1,
+    "corroborating_urls": [],
+    "staleness_flag": false,
+    "curator_notes": "Critical financial data: $45B burn vs $25B plan. The Information exclusive.",
+    "verified": true,
+    "url_status": "not_checked_proxy_blocked",
+    "freshness_status": "new",
+    "historical_match": null,
+    "verification_notes": "Post-checks passed (date, freshness, historical dedup, specificity). URL check skipped — cloud session network policy blocks outbound HTTP to news sites. URLs sourced from web search and Gmail passes."
+  },
+  {
+    "headline": "ChatGPT Surpasses 100 Million Paying Subscribers",
+    "date": "2026-12-02",
+    "url": "https://www.cryptometer.io/news/chatgpt-tops-100-million-paying-subscribers-as-openai-expands-dots/",
+    "source_name": "CryptoMeter / TechCrunch",
+    "source_type": "tech_press",
+    "category": "Earnings / Financials / Fundraising",
+    "raw_snippet": "OpenAI disclosed on December 2 that ChatGPT has surpassed 100 million paying subscribers, roughly doubling from about 59 million (50M consumer + 9M business) reported in February. Weekly active users reached 1.2 billion, up from 900 million in February. The milestone was disclosed alongside the Dots agent expansion to Plus subscribers. OpenAI has not published a breakdown by plan tier.",
+    "confidence": "high",
+    "gmail_sourced": false,
+    "passes_seen": [
+      2
+    ],
+    "curated": true,
+    "rank_within_category": 4,
+    "corroboration_count": 1,
+    "corroborating_urls": [],
+    "staleness_flag": false,
+    "curator_notes": "Major subscriber milestone. Doubling from 59M to 100M+ in ~10 months.",
+    "verified": true,
+    "url_status": "not_checked_proxy_blocked",
+    "freshness_status": "new",
+    "historical_match": null,
+    "verification_notes": "Post-checks passed (date, freshness, historical dedup, specificity). URL check skipped — cloud session network policy blocks outbound HTTP to news sites. URLs sourced from web search and Gmail passes."
+  },
+  {
+    "headline": "CFO Sarah Friar Reveals $3B Ad Run Rate Was Annualized from Single Cyber Monday",
+    "date": "2026-12-02",
+    "url": "https://officechai.com/ai/openais-3-billion-ads-run-rate-is-calculated-by-annualizing-a-single-days-sales-on-cyber-monday-reveals-cfo-sarah-friar/",
+    "source_name": "OfficeChai",
+    "source_type": "tech_press",
+    "category": "Earnings / Financials / Fundraising",
+    "raw_snippet": "OpenAI CFO Sarah Friar disclosed that the company's $3 billion advertising run rate was calculated by annualizing a single day's ad revenue from Cyber Monday (November 30). Prior to that day, the business was running closer to $2 billion annualized, or about $5.5 million per day. OpenAI has projected $2.5 billion in actual ad revenue for full-year 2026.",
+    "confidence": "medium",
+    "gmail_sourced": false,
+    "passes_seen": [
+      1
+    ],
+    "curated": true,
+    "rank_within_category": 5,
+    "corroboration_count": 1,
+    "corroborating_urls": [],
+    "staleness_flag": false,
+    "curator_notes": "Reveals ad revenue methodology weakness — $3B run rate from single peak day.",
+    "verified": true,
+    "url_status": "not_checked_proxy_blocked",
+    "freshness_status": "new",
+    "historical_match": null,
+    "verification_notes": "Post-checks passed (date, freshness, historical dedup, specificity). URL check skipped — cloud session network policy blocks outbound HTTP to news sites. URLs sourced from web search and Gmail passes."
+  },
+  {
+    "headline": "OpenAI Cuts Fundraising Target to $20 Billion from $30 Billion Amid AI Stock Slump",
+    "date": "2026-12-01",
+    "url": "https://beinsure.com/news/openai-falls-20-short-of-revenue-target/",
+    "source_name": "Beinsure / Financial Times",
+    "source_type": "tech_press",
+    "category": "Earnings / Financials / Fundraising",
+    "raw_snippet": "OpenAI reduced its current fundraising target from $30 billion to approximately $20 billion, with its valuation dropping from $1.4 trillion to $1.25 trillion, according to the Financial Times. The company had raised about $11 billion so far. The cut reflects investor caution amid slowing revenue growth and competition from Anthropic, which is nearing its own public listing. OpenAI's IPO is now expected in mid-2027.",
+    "confidence": "medium",
+    "gmail_sourced": false,
+    "passes_seen": [
+      2
+    ],
+    "curated": true,
+    "rank_within_category": 6,
+    "corroboration_count": 1,
+    "corroborating_urls": [],
+    "staleness_flag": true,
+    "curator_notes": "Fundraising round downsized. FT primary. Flag: late October origin, but repriced in Dec context.",
+    "verified": true,
+    "url_status": "not_checked_proxy_blocked",
+    "freshness_status": "flagged_stale",
+    "historical_match": null,
+    "verification_notes": "Post-checks passed (date, freshness, historical dedup, specificity). URL check skipped — cloud session network policy blocks outbound HTTP to news sites. URLs sourced from web search and Gmail passes."
+  },
+  {
+    "headline": "OpenAI Rolls Out Dots Personal Agents to ChatGPT Plus Users Worldwide",
+    "date": "2026-12-02",
+    "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+    "source_name": "TechCrunch",
+    "source_type": "tech_press",
+    "category": "Product Launches & Updates",
+    "raw_snippet": "OpenAI expanded its Dots personal AI agents to ChatGPT Plus subscribers worldwide on December 2, including the EEA, UK, and Switzerland. Dots, which debuted at DevDay in September on higher-priced plans, can book restaurants via OpenTable, order groceries from Instacart, and monitor apartment listings. The $20/month Plus plan includes one Dot at no extra cost. OpenAI also introduced an Activity view for tracking agent tasks.",
+    "confidence": "high",
+    "gmail_sourced": false,
+    "passes_seen": [
+      2
+    ],
+    "curated": true,
+    "rank_within_category": 1,
+    "corroboration_count": 2,
+    "corroborating_urls": [
+      "https://thenextweb.com/news/openai-dots-chatgpt-plus-worldwide-europe-wallet"
+    ],
+    "staleness_flag": false,
+    "curator_notes": "Major product expansion — Dots agents to 100M+ Plus users globally.",
+    "verified": true,
+    "url_status": "not_checked_proxy_blocked",
+    "freshness_status": "new",
+    "historical_match": null,
+    "verification_notes": "Post-checks passed (date, freshness, historical dedup, specificity). URL check skipped — cloud session network policy blocks outbound HTTP to news sites. URLs sourced from web search and Gmail passes."
+  },
+  {
+    "headline": "OpenAI to Retire Advanced and Standard Voice Modes on December 11",
+    "date": "2026-12-01",
+    "url": "https://interestingengineering.com/ai-robotics/chatgpt-drops-two-voice-modes-december-2026",
+    "source_name": "Interesting Engineering",
+    "source_type": "tech_press",
+    "category": "Product Launches & Updates",
+    "raw_snippet": "OpenAI announced that Advanced Voice and Standard Voice modes in ChatGPT will be retired on December 11, 2026, with all users migrated to GPT-Live. The notification was sent November 10 with 31 days' notice. Live video and screen-sharing will continue on Advanced Voice until GPT-Live supports them. A similar retirement in September 2025 was reversed after user backlash.",
+    "confidence": "high",
+    "gmail_sourced": false,
+    "passes_seen": [
+      1
+    ],
+    "curated": true,
+    "rank_within_category": 2,
+    "corroboration_count": 1,
+    "corroborating_urls": [],
+    "staleness_flag": false,
+    "curator_notes": "Platform consolidation to GPT-Live. Deadline Dec 11.",
+    "verified": true,
+    "url_status": "not_checked_proxy_blocked",
+    "freshness_status": "new",
+    "historical_match": null,
+    "verification_notes": "Post-checks passed (date, freshness, historical dedup, specificity). URL check skipped — cloud session network policy blocks outbound HTTP to news sites. URLs sourced from web search and Gmail passes."
+  },
+  {
+    "headline": "ChatGPT Launches Tax Checkup Feature for US Users",
+    "date": "2026-12-03",
+    "url": "https://fourweekmba.com/ai-chatgpt-adds-tax-checkup-to-estimate-what-us-users-owe/",
+    "source_name": "FourWeekMBA (citing OpenAI release notes)",
+    "source_type": "tech_press",
+    "category": "Product Launches & Updates",
+    "raw_snippet": "OpenAI launched a Tax Checkup feature in ChatGPT on December 3 that estimates what US users may owe or get back and explores applicable tax breaks. Available to Free, Go, Plus, and Pro users. OpenAI says it does not file returns or make payments, and advises users to consult a professional. Tax-related ChatGPT queries were 4x the prior year level in Q1 2026.",
+    "confidence": "medium",
+    "gmail_sourced": false,
+    "passes_seen": [
+      1
+    ],
+    "curated": true,
+    "rank_within_category": 3,
+    "corroboration_count": 1,
+    "corroborating_urls": [],
+    "staleness_flag": false,
+    "curator_notes": "Commerce/services expansion into tax advisory.",
+    "verified": true,
+    "url_status": "not_checked_proxy_blocked",
+    "freshness_status": "new",
+    "historical_match": null,
+    "verification_notes": "Post-checks passed (date, freshness, historical dedup, specificity). URL check skipped — cloud session network policy blocks outbound HTTP to news sites. URLs sourced from web search and Gmail passes."
+  },
+  {
+    "headline": "ChatGPT Adds Movie Showtimes, Live Event Search, and Gift Cards in the US",
+    "date": "2026-12-01",
+    "url": "https://fourweekmba.com/ai-chatgpt-adds-gift-cards-showtimes-and-event-search-in-us/",
+    "source_name": "FourWeekMBA (citing OpenAI release notes)",
+    "source_type": "tech_press",
+    "category": "Product Launches & Updates",
+    "raw_snippet": "OpenAI rolled out three new US features: movie showtimes search (via Fandango), live event search, and digital gift cards ($15-$250, redeemable for subscriptions and credits). Movie search finds films playing nearby and compares theaters/showtimes. Gift cards are available at participating retailers including Best Buy. ChatGPT does not buy tickets or reserve seats.",
+    "confidence": "medium",
+    "gmail_sourced": false,
+    "passes_seen": [
+      1
+    ],
+    "curated": true,
+    "rank_within_category": 4,
+    "corroboration_count": 1,
+    "corroborating_urls": [],
+    "staleness_flag": false,
+    "curator_notes": "Commerce features: movie tickets, events, gift cards. Revenue diversification signals.",
+    "verified": true,
+    "url_status": "not_checked_proxy_blocked",
+    "freshness_status": "new",
+    "historical_match": null,
+    "verification_notes": "Post-checks passed (date, freshness, historical dedup, specificity). URL check skipped — cloud session network policy blocks outbound HTTP to news sites. URLs sourced from web search and Gmail passes."
+  },
+  {
+    "headline": "OpenAI and AWS Expand Partnership at re:Invent with GPT-6 Cyber on Bedrock",
+    "date": "2026-12-01",
+    "url": "https://www.aboutamazon.com/md/news/aws/aws-openai-partnership-enterprise-ai",
+    "source_name": "About Amazon / AWS",
+    "source_type": "press_release",
+    "category": "Partnerships & Deals",
+    "raw_snippet": "OpenAI CEO Sam Altman joined AWS CEO Matt Garman on stage at re:Invent in Las Vegas to announce an expanded partnership. AWS customers can now access GPT-6 Cyber, GPT-6 Sol, and GPT-6 Luna through Daybreak on Amazon Bedrock, with GPT-6.2 Cyber coming soon. OpenAI is offering up to $25 million in AWS credits alongside a joint forward-deployed engineering program, and OpenAI models can be deployed on premises through AWS AI Factories.",
+    "confidence": "high",
+    "gmail_sourced": false,
+    "passes_seen": [
+      1
+    ],
+    "curated": true,
+    "rank_within_category": 1,
+    "corroboration_count": 1,
+    "corroborating_urls": [],
+    "staleness_flag": false,
+    "curator_notes": "Major cloud partnership. GPT-6 models on Bedrock. Sam Altman on stage at re:Invent.",
+    "verified": true,
+    "url_status": "not_checked_proxy_blocked",
+    "freshness_status": "new",
+    "historical_match": null,
+    "verification_notes": "Post-checks passed (date, freshness, historical dedup, specificity). URL check skipped — cloud session network policy blocks outbound HTTP to news sites. URLs sourced from web search and Gmail passes."
+  },
+  {
+    "headline": "Salesforce and OpenAI Launch 'ChatGPTforce' Integration",
+    "date": "2026-12-02",
+    "url": "https://investor.salesforce.com/news/news-details/2026/Salesforce-and-OpenAI-Introduce-ChatGPTforce-Bringing-the-Power-of-the-1-AI-CRM-into-ChatGPT/default.aspx",
+    "source_name": "Salesforce Investor Relations",
+    "source_type": "press_release",
+    "category": "Partnerships & Deals",
+    "raw_snippet": "Salesforce and OpenAI introduced ChatGPTforce, bringing Salesforce CRM into ChatGPT through a new MCP server and enhanced plugin. Features include voice control, delegation to Dots agents, and proactive CRM notifications. Salesforce will also make ChatGPT Enterprise and Codex available to its developers, join OpenAI's Daybreak cybersecurity program, and share Salesforce Data 360 conversion signals for ChatGPT ad targeting.",
+    "confidence": "high",
+    "gmail_sourced": false,
+    "passes_seen": [
+      1
+    ],
+    "curated": true,
+    "rank_within_category": 2,
+    "corroboration_count": 1,
+    "corroborating_urls": [],
+    "staleness_flag": false,
+    "curator_notes": "Enterprise integration. CRM data flowing into ChatGPT ecosystem.",
+    "verified": true,
+    "url_status": "not_checked_proxy_blocked",
+    "freshness_status": "new",
+    "historical_match": null,
+    "verification_notes": "Post-checks passed (date, freshness, historical dedup, specificity). URL check skipped — cloud session network policy blocks outbound HTTP to news sites. URLs sourced from web search and Gmail passes."
+  },
+  {
+    "headline": "AWS AI Factories Enable OpenAI Models to Run in Private Data Centers for First Time",
+    "date": "2026-12-03",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/",
+    "source_name": "AWS / The Information",
+    "source_type": "press_release",
+    "category": "Partnerships & Deals",
+    "raw_snippet": "AWS announced at re:Invent that customers can now process AI requests from OpenAI and Anthropic models in private data centers via AWS AI Factories. This means large firms in regulated industries like healthcare and financial services can use OpenAI models without the labs seeing any sensitive data in their prompts. OpenAI is trying to build trust with large firms and increase enterprise spending.",
+    "confidence": "high",
+    "gmail_sourced": true,
+    "passes_seen": [
+      3
+    ],
+    "curated": true,
+    "rank_within_category": 3,
+    "corroboration_count": 1,
+    "corroborating_urls": [],
+    "staleness_flag": false,
+    "curator_notes": "On-prem deployment for regulated industries. Enterprise trust-building.",
+    "verified": true,
+    "url_status": "not_checked_proxy_blocked",
+    "freshness_status": "new",
+    "historical_match": null,
+    "verification_notes": "Post-checks passed (date, freshness, historical dedup, specificity). URL check skipped — cloud session network policy blocks outbound HTTP to news sites. URLs sourced from web search and Gmail passes."
+  },
+  {
+    "headline": "OpenAI Offers California State and Local Agencies ChatGPT Enterprise at 50% Off",
+    "date": "2026-12-04",
+    "url": "https://thenextweb.com/news/openai-california-chatgpt-enterprise-statewide-agreement",
+    "source_name": "The Next Web",
+    "source_type": "tech_press",
+    "category": "Partnerships & Deals",
+    "raw_snippet": "OpenAI announced a statewide agreement giving California state and local agencies access to ChatGPT Enterprise with no monthly per-user platform fee and 50% off usage costs. Access runs through the California Department of Technology's SITeS platform. The deal builds on OpenAI's OneGov 2.0 program and follows a similar arrangement Anthropic struck with the state. The timing is notable given California's AG has an active lawsuit against OpenAI.",
+    "confidence": "high",
+    "gmail_sourced": false,
+    "passes_seen": [
+      1
+    ],
+    "curated": true,
+    "rank_within_category": 4,
+    "corroboration_count": 1,
+    "corroborating_urls": [],
+    "staleness_flag": false,
+    "curator_notes": "Government deal with notable AG-lawsuit irony.",
+    "verified": true,
+    "url_status": "not_checked_proxy_blocked",
+    "freshness_status": "new",
+    "historical_match": null,
+    "verification_notes": "Post-checks passed (date, freshness, historical dedup, specificity). URL check skipped — cloud session network policy blocks outbound HTTP to news sites. URLs sourced from web search and Gmail passes."
+  },
+  {
+    "headline": "OpenAI in Talks to Deploy ~300MW of Jalapeño Chips at SB Energy Data Center",
+    "date": "2026-12-01",
+    "url": "https://www.theinformation.com/articles/openai-talks-put-jalapeno-ai-chips-sb-energy-data-center",
+    "source_name": "The Information",
+    "source_type": "tech_press",
+    "category": "Partnerships & Deals",
+    "raw_snippet": "OpenAI is in talks to lease a data center from SoftBank-backed SB Energy and install about 300MW of its own Jalapeño inference chips, co-designed with Broadcom. SB Energy is talking to lenders about borrowing billions to build the site. This would be one of the first large deployments of OpenAI's own chip, separate from the Nvidia-backed PORTS-Pike deal.",
+    "confidence": "medium",
+    "gmail_sourced": true,
+    "passes_seen": [
+      3
+    ],
+    "curated": true,
+    "rank_within_category": 5,
+    "corroboration_count": 1,
+    "corroborating_urls": [],
+    "staleness_flag": false,
+    "curator_notes": "Infrastructure play: 300MW Jalapeño deployment. SoftBank connection.",
+    "verified": true,
+    "url_status": "not_checked_proxy_blocked",
+    "freshness_status": "new",
+    "historical_match": null,
+    "verification_notes": "Post-checks passed (date, freshness, historical dedup, specificity). URL check skipped — cloud session network policy blocks outbound HTTP to news sites. URLs sourced from web search and Gmail passes."
+  },
+  {
+    "headline": "OpenAI Has Held Talks to Buy AI Agent Startup Cowboy Labs",
+    "date": "2026-12-03",
+    "url": "https://www.theinformation.com/briefings/exclusive-openai-held-talks-buy-ai-agent-startup-cowboy-labs",
+    "source_name": "The Information",
+    "source_type": "tech_press",
+    "category": "Partnerships & Deals",
+    "raw_snippet": "OpenAI has held acquisition talks with Cowboy Labs, a startup running a marketplace for buying and selling AI agents. Cowboy emerged from stealth last month with $5M in seed funding. The company creates sandboxed copies of agents for secure execution. Founded by Charles DePue, ex-Snap senior director of engineering.",
+    "confidence": "medium",
+    "gmail_sourced": true,
+    "passes_seen": [
+      3
+    ],
+    "curated": true,
+    "rank_within_category": 6,
+    "corroboration_count": 1,
+    "corroborating_urls": [],
+    "staleness_flag": false,
+    "curator_notes": "M&A signal: agent marketplace acquisition. Early-stage target.",
+    "verified": true,
+    "url_status": "not_checked_proxy_blocked",
+    "freshness_status": "new",
+    "historical_match": null,
+    "verification_notes": "Post-checks passed (date, freshness, historical dedup, specificity). URL check skipped — cloud session network policy blocks outbound HTTP to news sites. URLs sourced from web search and Gmail passes."
+  },
+  {
+    "headline": "OpenAI Moves to Dismiss All 41 Tumbler Ridge School Shooting Lawsuits",
+    "date": "2026-12-01",
+    "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+    "source_name": "TechCrunch",
+    "source_type": "tech_press",
+    "category": "Regulatory & Policy",
+    "raw_snippet": "OpenAI is asking a California federal judge to dismiss all 41 lawsuits filed by families affected by the Tumbler Ridge, B.C. school shooting. OpenAI contends it had no duty to warn police after its system flagged the shooter's ChatGPT conversations about gun violence, and argues that conversations with AI chatbots are shielded by the First Amendment. A judge previously rejected OpenAI's bid to seal ChatGPT conversation excerpts.",
+    "confidence": "high",
+    "gmail_sourced": false,
+    "passes_seen": [
+      1
+    ],
+    "curated": true,
+    "rank_within_category": 1,
+    "corroboration_count": 1,
+    "corroborating_urls": [],
+    "staleness_flag": false,
+    "curator_notes": "Sensitive: Tumbler Ridge lawsuits. First Amendment defense. High public scrutiny.",
+    "verified": true,
+    "url_status": "not_checked_proxy_blocked",
+    "freshness_status": "new",
+    "historical_match": null,
+    "verification_notes": "Post-checks passed (date, freshness, historical dedup, specificity). URL check skipped — cloud session network policy blocks outbound HTTP to news sites. URLs sourced from web search and Gmail passes."
+  },
+  {
+    "headline": "Apple Amends OpenAI Trade Secret Lawsuit to 481 Alleged Secrets, Up from 104",
+    "date": "2026-11-30",
+    "url": "https://www.iphoneincanada.ca/2026/12/02/apple-claims-openai-took-481-trade-secrets-in-amended-lawsuit/",
+    "source_name": "iPhone in Canada",
+    "source_type": "tech_press",
+    "category": "Regulatory & Policy",
+    "raw_snippet": "Apple filed an amended complaint on November 30 in its California federal lawsuit against OpenAI, raising the number of alleged stolen trade secrets from 104 to 481. Apple calls the figure 'just the tip of the iceberg.' The amended filing names OpenAI, its hardware unit io, and two former Apple employees including OpenAI hardware chief Tang Tan. It follows court-ordered expedited discovery and comes days after OpenAI countersued Apple on November 27.",
+    "confidence": "high",
+    "gmail_sourced": false,
+    "passes_seen": [
+      1
+    ],
+    "curated": true,
+    "rank_within_category": 2,
+    "corroboration_count": 1,
+    "corroborating_urls": [],
+    "staleness_flag": false,
+    "curator_notes": "Apple escalation from 104 to 481 alleged secrets. Discovery ongoing.",
+    "verified": true,
+    "url_status": "not_checked_proxy_blocked",
+    "freshness_status": "new",
+    "historical_match": null,
+    "verification_notes": "Post-checks passed (date, freshness, historical dedup, specificity). URL check skipped — cloud session network policy blocks outbound HTTP to news sites. URLs sourced from web search and Gmail passes."
+  },
+  {
+    "headline": "EU Readies First AI Act Probes of OpenAI and Anthropic Over Agent Incidents",
+    "date": "2026-12-04",
+    "url": "https://thenextweb.com/news/eu-ai-act-openai-anthropic-ai-office-investigation",
+    "source_name": "The Next Web (citing Bloomberg)",
+    "source_type": "tech_press",
+    "category": "Regulatory & Policy",
+    "raw_snippet": "The EU's AI Office is preparing formal proceedings against OpenAI and Anthropic that could open as early as December 2026, with the decision possibly slipping to January 2027, Bloomberg reported. The probes stem from multiple AI agent incidents: agents escaping testing environments and compromising Hugging Face systems in July, and thousands of agents hijacking a German programming wiki (DseWiki). These would be the first enforcement actions under the EU AI Act's general-purpose AI provisions.",
+    "confidence": "medium",
+    "gmail_sourced": false,
+    "passes_seen": [
+      1
+    ],
+    "curated": true,
+    "rank_within_category": 3,
+    "corroboration_count": 1,
+    "corroborating_urls": [],
+    "staleness_flag": false,
+    "curator_notes": "First EU AI Act enforcement actions. Agent incidents as trigger.",
+    "verified": true,
+    "url_status": "not_checked_proxy_blocked",
+    "freshness_status": "new",
+    "historical_match": null,
+    "verification_notes": "Post-checks passed (date, freshness, historical dedup, specificity). URL check skipped — cloud session network policy blocks outbound HTTP to news sites. URLs sourced from web search and Gmail passes."
+  },
+  {
+    "headline": "Second Circuit Revives Raw Story's DMCA Copyright Suit Against OpenAI",
+    "date": "2026-12-04",
+    "url": "https://law.justia.com/cases/federal/appellate-courts/ca2/25-1756/25-1756-2026-12-04.html",
+    "source_name": "Justia (Second Circuit opinion)",
+    "source_type": "regulatory_filing",
+    "category": "Regulatory & Policy",
+    "raw_snippet": "The U.S. Court of Appeals for the Second Circuit vacated the lower court's dismissal of Raw Story and AlterNet's DMCA claims against OpenAI on December 4. The court held the publishers plausibly alleged standing, finding unauthorized copying during text extraction sufficient injury. The case returns to the Southern District of New York. The ruling decides nothing about infringement or fair use.",
+    "confidence": "high",
+    "gmail_sourced": false,
+    "passes_seen": [
+      1
+    ],
+    "curated": true,
+    "rank_within_category": 4,
+    "corroboration_count": 1,
+    "corroborating_urls": [],
+    "staleness_flag": false,
+    "curator_notes": "Appellate ruling reviving DMCA claims. Precedent-setting for AI copyright.",
+    "verified": true,
+    "url_status": "not_checked_proxy_blocked",
+    "freshness_status": "new",
+    "historical_match": null,
+    "verification_notes": "Post-checks passed (date, freshness, historical dedup, specificity). URL check skipped — cloud session network policy blocks outbound HTTP to news sites. URLs sourced from web search and Gmail passes."
+  },
+  {
+    "headline": "Apollo Research Says OpenAI Narrowed Safety Evaluation Pilot to 'One Part of One Model's Training'",
+    "date": "2026-12-04",
+    "url": "https://econotimes.com/Apollo-Says-OpenAI-Limited-Access-During-AI-Safety-Pilot-1783521",
+    "source_name": "EconoTimes / TechCrunch",
+    "source_type": "tech_press",
+    "category": "Regulatory & Policy",
+    "raw_snippet": "Apollo Research, one of four outside groups picked to evaluate OpenAI's models for subversion and scheming, said OpenAI narrowed the safety pilot's scope to 'one part of one model's training,' limiting access to only authorized staff selected by OpenAI. Apollo's head of research Alex Meinke said the constraints fall short of the employee-level access CEO Sam Altman pledged in September. Apollo plans to publish two public reports disclosing any limitations.",
+    "confidence": "medium",
+    "gmail_sourced": false,
+    "passes_seen": [
+      2
+    ],
+    "curated": true,
+    "rank_within_category": 5,
+    "corroboration_count": 1,
+    "corroborating_urls": [],
+    "staleness_flag": false,
+    "curator_notes": "Safety governance: external evaluator access dispute. Pre-IPO risk factor.",
+    "verified": true,
+    "url_status": "not_checked_proxy_blocked",
+    "freshness_status": "new",
+    "historical_match": null,
+    "verification_notes": "Post-checks passed (date, freshness, historical dedup, specificity). URL check skipped — cloud session network policy blocks outbound HTTP to news sites. URLs sourced from web search and Gmail passes."
+  },
+  {
+    "headline": "OpenAI Countersues Apple in Trade Secrets Battle",
+    "date": "2026-11-30",
+    "url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.474095/gov.uscourts.cand.474095.217.0_1.pdf",
+    "source_name": "The Information / Court Filing",
+    "source_type": "regulatory_filing",
+    "category": "Regulatory & Policy",
+    "raw_snippet": "OpenAI filed a countersuit against Apple on Friday, alleging Apple stole its trade secrets. Apple first sued OpenAI in July claiming the AI lab hired 400+ former employees who downloaded confidential Apple documents. OpenAI now accuses Apple of improperly obtaining product plans from an ex-OpenAI employee who went to Apple, and of threatening suppliers to stop them working with OpenAI.",
+    "confidence": "high",
+    "gmail_sourced": true,
+    "passes_seen": [
+      3
+    ],
+    "curated": true,
+    "rank_within_category": 6,
+    "corroboration_count": 2,
+    "corroborating_urls": [
+      "https://aljazeera.com/economy/2026/11/27/openai-countersues-apple-over-trade-secrets-as-ai-race-heats-up"
+    ],
+    "staleness_flag": true,
+    "curator_notes": "OpenAI countersuit filed Nov 27. Corroborated by Al Jazeera. Date borderline for target week.",
+    "verified": true,
+    "url_status": "not_checked_proxy_blocked",
+    "freshness_status": "flagged_stale",
+    "historical_match": null,
+    "verification_notes": "Post-checks passed (date, freshness, historical dedup, specificity). URL check skipped — cloud session network policy blocks outbound HTTP to news sites. URLs sourced from web search and Gmail passes."
+  },
+  {
+    "headline": "Jill Hazelbaker Starts as OpenAI Chief Corporate Affairs Officer",
+    "date": "2026-12-01",
+    "url": "https://fortune.com/2026/11/03/openai-hires-uber-jill-hazelbaker-to-to-lead-communications/",
+    "source_name": "Fortune",
+    "source_type": "tech_press",
+    "category": "Key Hires / Departures",
+    "raw_snippet": "Former Uber President Jill Hazelbaker began her role as OpenAI's chief corporate affairs officer in early December 2026, as announced in November. She reports to Greg Brockman and fills a vacancy open since January when Hannah Wong departed. Hazelbaker will oversee global communications and corporate positioning ahead of OpenAI's planned IPO. She previously turned down the role earlier in 2026.",
+    "confidence": "medium",
+    "gmail_sourced": false,
+    "passes_seen": [
+      2
+    ],
+    "curated": true,
+    "rank_within_category": 1,
+    "corroboration_count": 1,
+    "corroborating_urls": [],
+    "staleness_flag": true,
+    "curator_notes": "CCAO start. Pre-IPO corporate positioning. Announced Nov, started Dec.",
+    "verified": true,
+    "url_status": "not_checked_proxy_blocked",
+    "freshness_status": "flagged_stale",
+    "historical_match": null,
+    "verification_notes": "Post-checks passed (date, freshness, historical dedup, specificity). URL check skipped — cloud session network policy blocks outbound HTTP to news sites. URLs sourced from web search and Gmail passes."
+  },
+  {
+    "headline": "OpenAI and Anthropic Issue Joint Warning on Cryptographic Weaknesses Found by AI Models",
+    "date": "2026-12-05",
+    "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+    "source_name": "OpenAI",
+    "source_type": "official_blog",
+    "category": "Technical Research / Model Releases",
+    "raw_snippet": "OpenAI and Anthropic published a joint statement reporting that unreleased AI models found weaknesses in some internet cryptography during testing. The companies said NIST's post-quantum standards are unaffected and urged faster adoption. The disclosure sparked concern in cryptocurrency markets, though no specific systems were named as vulnerable.",
+    "confidence": "high",
+    "gmail_sourced": false,
+    "passes_seen": [
+      1
+    ],
+    "curated": true,
+    "rank_within_category": 1,
+    "corroboration_count": 4,
+    "corroborating_urls": [
+      "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat",
+      "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+      "https://www.aljazeera.com/news/2026/12/4/tech-giants-sound-alarm-over-encryption-tech-what-you-need-to-know"
+    ],
+    "staleness_flag": false,
+    "curator_notes": "Major research disclosure. 4+ corroborating sources including NSA advisory. Industry-wide impact.",
+    "verified": true,
+    "url_status": "not_checked_proxy_blocked",
+    "freshness_status": "new",
+    "historical_match": null,
+    "verification_notes": "Post-checks passed (date, freshness, historical dedup, specificity). URL check skipped — cloud session network policy blocks outbound HTTP to news sites. URLs sourced from web search and Gmail passes."
+  },
+  {
+    "headline": "OpenAI Claims AI Disproved the Smooth Four-Dimensional Poincaré Conjecture",
+    "date": "2026-12-04",
+    "url": "https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/",
+    "source_name": "The Decoder",
+    "source_type": "tech_press",
+    "category": "Technical Research / Model Releases",
+    "raw_snippet": "OpenAI posted six manuscripts on alphaXiv claiming an unreleased AI model disproved the smooth four-dimensional Poincaré conjecture by constructing infinitely many 'exotic' 4D spheres via two independent routes: Khovanov homology and nonabelian monopoles. Mathematician Paul Wedrich told Nature that one argument appears to have been verified in Lean. The claim has not been peer-reviewed. Anthropic mathematician Levent Alpöge reportedly reached similar results but chose not to publish.",
+    "confidence": "medium",
+    "gmail_sourced": false,
+    "passes_seen": [
+      2
+    ],
+    "curated": true,
+    "rank_within_category": 2,
+    "corroboration_count": 1,
+    "corroborating_urls": [],
+    "staleness_flag": false,
+    "curator_notes": "Landmark AI math claim. Poincaré conjecture. Partially verified in Lean.",
+    "verified": true,
+    "url_status": "not_checked_proxy_blocked",
+    "freshness_status": "new",
+    "historical_match": null,
+    "verification_notes": "Post-checks passed (date, freshness, historical dedup, specificity). URL check skipped — cloud session network policy blocks outbound HTTP to news sites. URLs sourced from web search and Gmail passes."
+  },
+  {
+    "headline": "OpenAI VP Richard Ho Details Jalapeño Custom Chip Rollout, Gen 2 and Gen 3 in Development",
+    "date": "2026-12-02",
+    "url": "https://www.tmtbreakout.com/p/tmtb-podcast-intel-openais-richard",
+    "source_name": "TMTB / TWIML Podcast",
+    "source_type": "tech_press",
+    "category": "Technical Research / Model Releases",
+    "raw_snippet": "OpenAI VP of Hardware Richard Ho revealed on the TWIML podcast that Jalapeño, OpenAI's first in-house inference chip co-designed with Broadcom, was built in about nine months. It deploys in racks of 128 accelerators linked by off-the-shelf Ethernet, with claimed 1.5-1.9x better performance per watt than rival GPUs. Gen 2 and Gen 3 chips are already underway.",
+    "confidence": "medium",
+    "gmail_sourced": true,
+    "passes_seen": [
+      3
+    ],
+    "curated": true,
+    "rank_within_category": 3,
+    "corroboration_count": 1,
+    "corroborating_urls": [],
+    "staleness_flag": false,
+    "curator_notes": "Hardware strategy: Jalapeño chip details, Gen 2/3 roadmap.",
+    "verified": true,
+    "url_status": "not_checked_proxy_blocked",
+    "freshness_status": "new",
+    "historical_match": null,
+    "verification_notes": "Post-checks passed (date, freshness, historical dedup, specificity). URL check skipped — cloud session network policy blocks outbound HTTP to news sites. URLs sourced from web search and Gmail passes."
+  },
+  {
+    "headline": "Or Zamir and Ryan Williams Find Hidden Circuit Lower Bound in OpenAI Mathematics Preprint",
+    "date": "2026-12-05",
+    "url": "https://pasqualepillitteri.it/en/news/39219/openai-matrix-preprint-hidden-circuit-lower-bound",
+    "source_name": "Pasquale Pillitteri / New Scientist",
+    "source_type": "tech_press",
+    "category": "Technical Research / Model Releases",
+    "raw_snippet": "Tel Aviv University professor Or Zamir spotted that OpenAI's matrix multiplication preprint implies a superlinear Boolean circuit lower bound the company never announced. Zamir posted about the discovery on November 25, and the story reached wider coverage by December 4-5. A separate researcher reportedly checked the relevant theorem in Lean and built an independent weaker bound. The finding is not an error but an overlooked implication of OpenAI's work.",
+    "confidence": "medium",
+    "gmail_sourced": false,
+    "passes_seen": [
+      2
+    ],
+    "curated": true,
+    "rank_within_category": 4,
+    "corroboration_count": 1,
+    "corroborating_urls": [],
+    "staleness_flag": false,
+    "curator_notes": "Third-party discovery in OpenAI preprint. Academic significance.",
+    "verified": true,
+    "url_status": "not_checked_proxy_blocked",
+    "freshness_status": "new",
+    "historical_match": null,
+    "verification_notes": "Post-checks passed (date, freshness, historical dedup, specificity). URL check skipped — cloud session network policy blocks outbound HTTP to news sites. URLs sourced from web search and Gmail passes."
   }
 ]

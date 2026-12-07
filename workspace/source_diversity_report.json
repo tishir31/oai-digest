@@ -1,16 +1,11 @@
 {
-  "total_curated": 23,
-  "source_type_distribution": {
-    "wire_service": 4,
-    "tech_press": 9,
-    "official_blog": 6,
-    "developer_docs": 2,
-    "regulatory_filing": 1,
-    "other": 1
+  "source_type_counts": {
+    "wire_service": 2,
+    "tech_press": 19,
+    "press_release": 3,
+    "regulatory_filing": 2,
+    "official_blog": 1
   },
-  "dominant_source_type": "tech_press",
-  "dominant_source_pct": 39.1,
-  "has_official_sources": true,
-  "warnings": [],
-  "verdict": "diverse"
+  "unique_outlets": 24,
+  "diversity_warning": "Over 60% of items (19/27) are tech_press"
 }

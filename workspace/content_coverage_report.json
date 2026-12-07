@@ -1,0 +1,6 @@
+{
+  "verdict": "skipped",
+  "reason": "Vercel proxy blocked by cloud session network policy",
+  "curated_count": 27,
+  "category_coverage": "6/6"
+}

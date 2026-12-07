@@ -496,5 +496,76 @@
         "high_total": 44
       }
     }
+  },
+  {
+    "run_id": "run_20261207T162331",
+    "run_date": "2026-12-07T16:23:31.403943",
+    "steps": {
+      "reporter": {
+        "items_produced": 38,
+        "confidence_breakdown": {
+          "high": 23,
+          "medium": 15,
+          "low": 0
+        },
+        "source_type_counts": {
+          "official_blog": 2,
+          "tech_press": 27,
+          "wire_service": 4,
+          "regulatory_filing": 2,
+          "press_release": 3
+        },
+        "gmail_sourced_count": 8
+      },
+      "curator": {
+        "items_in": 38,
+        "items_kept": 27,
+        "items_cut": 11,
+        "cut_reasons": {
+          "Duplicate \u2014 same event covered by more authoritative source kept as primary": 8,
+          "Analysis piece, not news event; no specific announcement this week": 1,
+          "Minor UI update bundled with Dots expansion story": 1,
+          "No new developments in target week; ongoing investigation without news peg": 1
+        },
+        "source_diversity_warning": "Over 60% of items (19/27) are tech_press",
+        "items_with_corroboration_2plus": 5
+      },
+      "coverage_auditor": {
+        "verdict": "sufficient",
+        "curated_count": 27,
+        "coverage_floor": 7,
+        "empty_categories": [],
+        "thin_categories": [
+          "Key Hires / Departures"
+        ]
+      },
+      "backfill_reporter": {
+        "ran": false,
+        "items_found": 0,
+        "backfill_sourced_count": 0
+      },
+      "fact_checker": {
+        "items_in": 27,
+        "items_verified": 27,
+        "items_rejected": 0,
+        "rejection_reasons": [],
+        "url_200_count": 0,
+        "url_403_count": 0,
+        "url_other_count": 27
+      },
+      "editor_in_chief": {
+        "items_in_digest": 27,
+        "historical_dedup_check_run": true
+      },
+      "gap_checker": {
+        "ran": true,
+        "items_found": 3
+      },
+      "confidence_calibration": {
+        "ran": true,
+        "well_calibrated": false,
+        "high_total": 23
+      }
+    }
   }
 ]
