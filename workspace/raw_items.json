@@ -1,87 +1,196 @@
 [
   {
-    "headline": "OpenAI APAC Head Kiran Mani Exits After Six Months",
+    "headline": "OpenAI Confirms Jony Ive Consumer Device Reveal Delayed to 2027",
     "date": "2026-12-12",
-    "source": "Exchange4Media / Inc42",
-    "url": "https://exchange4media.com/people-movement-news/openai-confirms-kiran-manis-exit-thanks-him-for-his-leadership-161272.html",
-    "summary": "Kiran Mani, OpenAI Asia Pacific and Japan head, left the company less than six months after joining. OpenAI confirmed the departure but gave no reason. Oliver Jay, who runs international strategy, is overseeing the region on an interim basis.",
-    "category": "Key Hires / Departures",
-    "confidence": "high",
+    "url": "https://www.pymnts.com/artificial-intelligence-2/2026/openai-delays-first-consumer-device-to-2027/",
+    "source_name": "PYMNTS",
     "source_type": "tech_press",
-    "corroborating_urls": [
-      "https://inc42.com/buzz/openai-apac-md-kiran-mani-quits-within-six-months-of-joining/",
-      "https://www.theweek.in/news/biz-tech/2026/12/13/open-ais-asia-pacific-and-japan-head-kiran-mani-quits-in-six-months-who-is-he.html"
-    ],
-    "passes_seen": [
-      1
-    ]
-  },
-  {
-    "headline": "OpenAI Publishes 12 AI-Generated Math Manuscripts Claiming Proofs of abc Conjecture",
-    "date": "2026-12-12",
-    "source": "Multiple sources",
-    "url": "https://letsdatascience.com/news/openai-posts-unreviewed-manuscript-claiming-proof-of-abc-con-d93fa8be",
-    "summary": "OpenAI posted 12 unrefereed manuscripts to its GitHub repository on Dec 11-12, written by an internal model. Papers claim proofs of the abc conjecture, Schanuel conjecture, and extended Riemann hypothesis. Lean formalizations pass formal checks, but no peer review has occurred.",
-    "category": "Technical Research / Model Releases",
-    "confidence": "high",
-    "source_type": "research_preprint",
-    "corroborating_urls": [
-      "https://sharedsapience.substack.com/p/the-century-report-december-13-2026",
-      "https://shiftdelete.net/en/openai-abc-conjecture-proof-12-math-papers",
-      "https://cellcog.ai/blog/openai-abc-riemann-proofs/"
-    ],
-    "passes_seen": [
-      1
-    ]
-  },
-  {
-    "headline": "OpenAI Launches GPT-6.3 Astra as New Flagship Model",
-    "date": "2026-12-11",
-    "source": "VentureBeat",
-    "url": "https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode",
-    "summary": "OpenAI launched GPT-6.3 Astra on Dec 11, its new flagship model for ChatGPT and Codex. The model features native audio-video perception and a 24-hour Persistent mode, with 3x usage for Plus/Pro/Business users. API pricing held at $8/$40 per million input/output tokens.",
     "category": "Product Launches & Updates",
+    "raw_snippet": "OpenAI confirmed it will not unveil the Jony Ive-designed consumer AI hardware device in 2026 as previously planned, pushing the reveal to 2027. Shipping is expected no earlier than late February 2027 per an earlier court filing. No price, specifications, product name, or exact reveal date have been disclosed. The delay follows reports that Ive's team faced software and hardware challenges.",
     "confidence": "high",
-    "source_type": "tech_press",
-    "corroborating_urls": [
-      "https://www.macrumors.com/2026/12/11/openai-gpt-6-3-astra/",
-      "https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not/",
-      "https://stockanalysis.com/news/openai-launches-gpt-6-3-astra/"
-    ],
+    "gmail_sourced": false,
     "passes_seen": [
       1
     ]
   },
   {
-    "headline": "OpenAI Misses Q4 Product Revenue Goal by 42%, WSJ Reports",
-    "date": "2026-12-11",
-    "source": "Bloomberg / WSJ",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-11/openai-misses-product-revenue-goal-by-42-wsj-says",
-    "summary": "Bloomberg reported that OpenAI missed its Q4 enterprise product revenue target by 42%, with annualized revenue flat at ~$50B. Sales to key customers dropped in November, and the company struggled to boost advertising revenue. The report fueled a broader AI sector selloff.",
-    "category": "Earnings / Financials / Fundraising",
-    "confidence": "high",
+    "headline": "Kiran Mani Exits as OpenAI's Asia-Pacific Managing Director After Just Six Months",
+    "date": "2026-12-12",
+    "url": "https://inc42.com/buzz/openai-apac-md-kiran-mani-quits-within-six-months-of-joining/",
+    "source_name": "Inc42",
     "source_type": "tech_press",
-    "corroborating_urls": [
-      "https://qz.com/openai-enterprise-revenue-target-miss-42-percent-121426",
-      "https://news.bgov.com/esg/openai-revenue-slowdown-report-fuels-global-ai-selloff"
-    ],
+    "category": "Key Hires / Departures",
+    "raw_snippet": "Kiran Mani, hired in March 2026 from JioStar to lead OpenAI's Asia-Pacific operations, exited the company in December after fewer than six months. OpenAI confirmed his departure. Oliver Jay is reportedly taking interim charge of the region, with Andreas Hartl named to lead the enterprise business in APAC. The reason for Mani's departure has not been disclosed.",
+    "confidence": "high",
+    "gmail_sourced": false,
     "passes_seen": [
       1
     ]
   },
   {
-    "headline": "OpenAI Revenue Slowdown Triggers Broad AI Sector Selloff",
-    "date": "2026-12-11",
-    "source": "Bloomberg Government / PreMarket Daily",
-    "url": "https://news.bgov.com/esg/openai-revenue-slowdown-report-fuels-global-ai-selloff",
-    "summary": "Reports of OpenAI revenue slowdown triggered a broad AI sector selloff. Nvidia shares fell 7%, neocloud providers CoreWeave and Nebius dropped over 8%. The selloff intensified after Dec 11 Bloomberg report confirmed OpenAI missed enterprise targets by 42%.",
-    "category": "Earnings / Financials / Fundraising",
-    "confidence": "high",
+    "headline": "OpenAI IPO Now Expected Mid-to-Late 2027 After Revenue Misses",
+    "date": "2026-12-12",
+    "url": "https://www.morningstar.com/stocks/openai-missed-multiple-revenue-targetsheres-why-it-likely-wont-ipo-this-year",
+    "source_name": "Morningstar",
     "source_type": "tech_press",
-    "corroborating_urls": [
-      "https://premarketdaily.com/2026/12/04/openai-revenue-miss-drags-nasdaq-futures-down-2-6-while-jobs-data-looms/",
-      "https://tldrdailynews.com/news/business/business/openai-revenue-miss-triggers-broad-ai-sector-sell-off-3qzlmzaber"
-    ],
+    "category": "Earnings / Financials / Fundraising",
+    "raw_snippet": "Morningstar published analysis on December 12 citing missed revenue targets as further evidence OpenAI's IPO is unlikely in 2026. CEO Sam Altman confirmed in September he 'would say not 2026.' With revenue stalling at ~$50B run rate and 2025 net losses of $38.5B, Morningstar considers mid-to-late 2027 the realistic window. The company has not publicly confirmed an exchange or offering size.",
+    "confidence": "high",
+    "gmail_sourced": false,
+    "passes_seen": [
+      1
+    ]
+  },
+  {
+    "headline": "OpenAI Publishes 12 Mathematical Manuscripts Claiming Proofs of Extended Riemann Hypothesis and abc Conjecture",
+    "date": "2026-12-12",
+    "url": "https://www.unite.ai/openai-adds-12-manuscripts-claiming-riemann-and-abc-proofs/",
+    "source_name": "Unite.AI",
+    "source_type": "tech_press",
+    "category": "Technical Research / Model Releases",
+    "raw_snippet": "OpenAI added twelve manuscripts to its public math repository on December 12, claiming proofs of the extended Riemann hypothesis, the abc conjecture, and Schanuel's conjecture, bringing its total to 748 manuscripts. MIT mathematician Andrew Sutherland verified the Lean proof files passed formal checks using Claude Code. Math professor Abhishek Saha called the Riemann proof 'a psychedelic dream conjured up by a superhuman AI, bearing little resemblance to recognisable human mathematics.'",
+    "confidence": "high",
+    "gmail_sourced": false,
+    "passes_seen": [
+      2
+    ]
+  },
+  {
+    "headline": "OpenAI Asia Pacific Head Kiran Mani Departs After Less Than Six Months",
+    "date": "2026-12-12",
+    "url": "https://wisevoter.com/world/2026/12/12/openai-parts-ways-kiran-mani",
+    "source_name": "Wisevoter",
+    "source_type": "tech_press",
+    "category": "Key Hires / Departures",
+    "raw_snippet": "OpenAI parted ways with Asia Pacific managing director Kiran Mani in December 2026, less than six months after he joined in June from JioStar. The company confirmed the exit but gave no reason. Oliver Jay, Managing Director of International, has taken over APAC responsibilities. No permanent successor was named.",
+    "confidence": "high",
+    "gmail_sourced": false,
+    "passes_seen": [
+      2
+    ]
+  },
+  {
+    "headline": "Former OpenAI and Anthropic Safety Employees Lobby Lawmakers to Slow Frontier AI Development",
+    "date": "2026-12-12",
+    "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+    "source_name": "TechCrunch",
+    "source_type": "tech_press",
+    "category": "Regulatory & Policy",
+    "raw_snippet": "Former safety employees from OpenAI and Anthropic are pushing for legislation to slow frontier AI development, citing competitive pressures that have undermined safety efforts. Former OpenAI employee Jasmine Wang, who says she was fired under 'suspicious circumstances,' joined nonprofit Encode to work on AI policy. OpenAI pushed back, pointing to its decisions to pause frontier training twice and delay GPT-6.1 Astra over safety standards.",
+    "confidence": "high",
+    "gmail_sourced": false,
+    "passes_seen": [
+      2
+    ]
+  },
+  {
+    "headline": "OpenAI Pushes Consumer Hardware Device Reveal to 2027",
+    "date": "2026-12-12",
+    "url": "https://www.businesstoday.com.my/2026/12/12/openai-pushes-first-ai-hardware-device-unveiling-to-2027/",
+    "source_name": "Business Today / Fortune",
+    "source_type": "tech_press",
+    "category": "Product Launches & Updates",
+    "raw_snippet": "OpenAI will not reveal its Jony Ive-designed consumer hardware device in 2026 as originally planned, pushing the unveiling to 2027, Fortune reported. Sam Altman confirmed the delay but declined to explain the reason or share broader plans for the device. The company had previously indicated in a February court filing that the device would not ship before end of February 2027.",
+    "confidence": "high",
+    "gmail_sourced": false,
+    "passes_seen": [
+      2
+    ]
+  },
+  {
+    "headline": "OpenAI Posts 12 AI-Generated Math Preprints Claiming abc Conjecture, Schanuel, and Extended Riemann Proofs",
+    "date": "2026-12-12",
+    "url": "https://aiweekly.co/alerts/openai-posts-12-preprints-claiming-abc-schanuel-riemann-proofs",
+    "source_name": "AI Weekly",
+    "source_type": "tech_press",
+    "category": "Technical Research / Model Releases",
+    "raw_snippet": "OpenAI posted 12 AI-generated preprints to its public openai/math GitHub repository on December 12, covering proofs of the abc conjecture, Schanuel's conjecture, and the extended Riemann hypothesis for Dedekind zeta functions. None has been peer reviewed. The abc conjecture theorem is listed in the repo's Lean catalogue, though Schanuel's has no Lean formalization.",
+    "confidence": "medium",
+    "gmail_sourced": false,
+    "passes_seen": [
+      1
+    ]
+  },
+  {
+    "headline": "OpenAI Explores AI Centre of Excellence and Data Centre Investment in Telangana, India",
+    "date": "2026-12-12",
+    "url": "https://www.deccanchronicle.com/amp/southern-states/telangana/openai-to-finalise-massive-investment-roadmap-for-telangana-2013248",
+    "source_name": "Deccan Chronicle",
+    "source_type": "tech_press",
+    "category": "Partnerships & Deals",
+    "raw_snippet": "OpenAI's CTO met with Telangana Chief Minister A. Revanth Reddy to explore establishing a Global Centre of Excellence in AI and an investment roadmap for AI computing and data centre infrastructure. This follows OpenAI's February 2026 partnership with Tata Group for 100MW of AI-ready data center capacity scaling to 1GW. No specific investment figure, site, or timeline has been confirmed.",
+    "confidence": "medium",
+    "gmail_sourced": false,
+    "passes_seen": [
+      1
+    ]
+  },
+  {
+    "headline": "OpenAI Launches GPT-6.3 Astra as New Flagship Model with 3x Usage for Paid Subscribers",
+    "date": "2026-12-11",
+    "url": "https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not/",
+    "source_name": "Fortune",
+    "source_type": "tech_press",
+    "category": "Technical Research / Model Releases",
+    "raw_snippet": "OpenAI released GPT-6.3 Astra on December 11, its latest flagship model aimed at coding, visual design, and professional work. The model can process audio and video input directly and features a persistent mode that can work on a single task for up to 24 hours. Paid ChatGPT subscribers (Plus, Pro, Business) receive approximately 3x the usage compared to GPT-6.2 Astra at no additional cost.",
+    "confidence": "high",
+    "gmail_sourced": false,
+    "passes_seen": [
+      1
+    ]
+  },
+  {
+    "headline": "GPT-6.3 Astra Safety Card Rates Cybersecurity Capability at 'Critical' Threshold",
+    "date": "2026-12-11",
+    "url": "https://gizmodo.com/openai-really-wants-you-to-know-its-new-model-doesnt-suck-2000851978",
+    "source_name": "Gizmodo",
+    "source_type": "tech_press",
+    "category": "Technical Research / Model Releases",
+    "raw_snippet": "OpenAI's system card for GPT-6.3 Astra rates its cybersecurity capability at the 'Critical' level under the company's Preparedness Framework, the same as GPT-6.2 Astra. The model reportedly achieves an estimated 90% single-attempt success rate for arbitrary code execution in Chrome's renderer in internal testing, up from 60% for GPT-6.2 Astra. Only organizations approved for Daybreak Red are eligible for reduced cybersecurity refusals.",
+    "confidence": "high",
+    "gmail_sourced": false,
+    "passes_seen": [
+      1
+    ]
+  },
+  {
+    "headline": "OpenAI Reportedly Misses Business Revenue Target by 42% as Growth Slows",
+    "date": "2026-12-11",
+    "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+    "source_name": "TechCrunch",
+    "source_type": "tech_press",
+    "category": "Earnings / Financials / Fundraising",
+    "raw_snippet": "The Wall Street Journal reported that OpenAI's business product revenue came in 42% below its internal Q4 target in November. Advertising revenue was nearly 20% behind target. Total revenue grew just 3% month-over-month between October and November, with the company's run rate stalling at approximately $50 billion \u2014 20% below its Q4 goal.",
+    "confidence": "high",
+    "gmail_sourced": false,
+    "passes_seen": [
+      1
+    ]
+  },
+  {
+    "headline": "OpenAI Ends Self-Serve Fine-Tuning on December 15, Accelerating Planned Shutdown",
+    "date": "2026-12-11",
+    "url": "https://www.eweek.com/news/openai-fine-tuning-api-december-2026-shutdown/",
+    "source_name": "eWeek",
+    "source_type": "tech_press",
+    "category": "Product Launches & Updates",
+    "raw_snippet": "OpenAI moved up the cutoff for new self-serve fine-tuning jobs from January 6, 2027 to December 15, 2026. After that date, the fine-tuning grader endpoints and training limits endpoint will be removed. Existing fine-tuned models continue to run inference until their base model retires (gpt-4.1 and gpt-4.1-mini retire January 14, 2027). OpenAI has not identified a direct replacement for self-serve fine-tuning.",
+    "confidence": "high",
+    "gmail_sourced": false,
+    "passes_seen": [
+      1
+    ]
+  },
+  {
+    "headline": "OpenAI Launches GPT-6.3 Astra as New Flagship Model with Native Audio-Video and 24-Hour Persistent Mode",
+    "date": "2026-12-11",
+    "url": "https://www.macrumors.com/2026/12/11/openai-gpt-6-3-astra/",
+    "source_name": "MacRumors",
+    "source_type": "tech_press",
+    "category": "Technical Research / Model Releases",
+    "raw_snippet": "OpenAI released GPT-6.3 Astra on December 11 as its new flagship model, rolling out to ChatGPT and Codex for Plus, Pro, Business, Enterprise, and Edu users. The model natively perceives audio and video for the first time and introduces a Persistent mode allowing tasks to run for up to 24 hours. API pricing stays at $8/$40 per million tokens. Sam Altman said 'please forgive us for the last model,' acknowledging GPT-6.2 Astra had disappointed users.",
+    "confidence": "high",
+    "gmail_sourced": false,
     "passes_seen": [
       2
     ]
@@ -89,188 +198,212 @@
   {
     "headline": "OpenAI Hires New CMO Georgie Jeffreys From Uber",
     "date": "2026-12-11",
-    "source": "The Information",
     "url": "https://www.theinformation.com/articles/openai-hires-new-cmo-from-uber",
-    "summary": "OpenAI hired Georgie Jeffreys as its new Chief Marketing Officer. Jeffreys spent a decade at Uber and replaces Kate Rouch who left earlier this year.",
-    "category": "Key Hires / Departures",
-    "confidence": "high",
+    "source_name": "The Information",
     "source_type": "tech_press",
-    "corroborating_urls": [],
+    "category": "Key Hires / Departures",
+    "raw_snippet": "OpenAI hired Georgie Jeffreys as its new Chief Marketing Officer. Jeffreys spent a decade at Uber and replaces Kate Rouch who left earlier this year.",
+    "confidence": "high",
+    "gmail_sourced": true,
     "passes_seen": [
       3
     ]
   },
   {
-    "headline": "Sam Altman Says Jony Ive Hardware Device Delayed to 2027",
+    "headline": "GPT-6.3 Astra Healthcare Configuration Available via Responses API",
     "date": "2026-12-11",
-    "source": "Fortune",
-    "url": "https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not/",
-    "summary": "Sam Altman told Fortune that the Jony Ive-designed hardware device will not be publicly revealed in 2026 and is now due in 2027. The device is a screenless home computer with camera, developed by io (acquired May 2025 for ~$6.5B).",
+    "url": "https://help.openai.com/en/articles/20001656-healthcare-model-configurations-in-the-openai-api",
+    "source_name": "OpenAI Help Center",
+    "source_type": "developer_docs",
     "category": "Product Launches & Updates",
+    "raw_snippet": "OpenAI made GPT-6.3 Astra Healthcare available through the Responses API for eligible API organizations. The healthcare configuration pairs GPT-6.3 Astra with OpenAI's clinical harness and uses a dedicated medical search index. The model is also available in GPT-6 Luna Healthcare and GPT-6.1 Terra Healthcare variants. No separate ChatGPT Healthcare workspace is required.",
     "confidence": "medium",
-    "source_type": "tech_press",
-    "corroborating_urls": [],
+    "gmail_sourced": false,
     "passes_seen": [
       1
     ]
   },
   {
-    "headline": "GPT-6.3 Astra Retains Critical Cybersecurity Risk Rating Under OpenAI Safety Framework",
-    "date": "2026-12-11",
-    "source": "Stock Analysis",
-    "url": "https://stockanalysis.com/news/openai-launches-gpt-6-3-astra/",
-    "summary": "GPT-6.3 Astra carries the same Critical cybersecurity risk rating as its predecessor GPT-6.2 under OpenAI safety preparedness framework, despite being launched as the company's most capable model.",
-    "category": "Technical Research / Model Releases",
-    "confidence": "medium",
-    "source_type": "tech_press",
-    "corroborating_urls": [],
-    "passes_seen": [
-      2
-    ]
-  },
-  {
-    "headline": "ChatGPT Head Adam Fry Reportedly Leaves OpenAI for Anthropic",
+    "headline": "OpenAI Advertising Business Reaches $3B Annualized Revenue, Triple August Level",
     "date": "2026-12-10",
-    "source": "TechFlowPost",
-    "url": "https://www.techflowpost.com/en-US/article/36171/chatgpt-head-adam-fry-leaves-openai-joins-anthropic",
-    "summary": "ChatGPT consumer product lead Adam Fry reportedly left OpenAI to join Anthropic. Two other staff, Hunter Lightman and Dor Levi, were also reported to have departed. No confirmation from major outlets; treat as unverified.",
-    "category": "Key Hires / Departures",
-    "confidence": "low",
+    "url": "https://blockspace.media/insight/openai-revenue-misses-q4-target/",
+    "source_name": "Blockspace Media",
     "source_type": "tech_press",
-    "corroborating_urls": [],
+    "category": "Earnings / Financials / Fundraising",
+    "raw_snippet": "OpenAI's advertising business has reached $3 billion in annualized revenue as of December 2026, tripling from $1 billion in August. The ads bright spot comes against the backdrop of overall revenue stalling near $50 billion annualized, nearly 20% below the company's internal Q4 targets. CFO remarks indicate advertising is now the fastest-growing revenue line.",
+    "confidence": "medium",
+    "gmail_sourced": false,
     "passes_seen": [
       2
     ]
   },
   {
-    "headline": "OpenAI Publishes Water and Electricity Usage Per ChatGPT Query",
-    "date": "2026-12-09",
-    "source": "OpenAI Blog",
-    "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
-    "summary": "OpenAI published its first environmental usage report, showing a median ChatGPT query uses 0.33 Wh of electricity and 0.002 mL of onsite water. Average figures are significantly higher (2.9 Wh, ~1 mL). Between March-July, efficiency improved 27% on electricity and 50% on water.",
-    "category": "Regulatory & Policy",
-    "confidence": "high",
-    "source_type": "official_blog",
-    "corroborating_urls": [
-      "https://www.foxbusiness.com/technology/openai-reveals-chatgpt-water-electricity-usage-new-report",
-      "https://interestingengineering.com/ai-robotics/openai-chatgpt-energy-data-center-water-consumption"
-    ],
-    "passes_seen": [
-      1
-    ]
-  },
-  {
-    "headline": "OpenAI Rolls Out Violence-Related Safety Interventions in ChatGPT",
-    "date": "2026-12-09",
-    "source": "OpenAI Blog",
-    "url": "https://openai.com/index/violence-interventions-in-chatgpt/",
-    "summary": "OpenAI announced expanded safety interventions for violence-related conversations in ChatGPT, developed with Moonshot. Measures include in-chat warnings, conversation termination, and 24-hour account pauses. Parents of linked teen accounts receive notifications. Community Safety Report planned for early 2027.",
-    "category": "Regulatory & Policy",
-    "confidence": "high",
-    "source_type": "official_blog",
-    "corroborating_urls": [
-      "https://www.itechpost.com/articles/238011/20261210/chatgpt-gets-new-safety-interventions-openai-targets-conversations-linked-violence.htm",
-      "https://www.eweek.com/news/openai-teen-safety-gpt-5-2/"
-    ],
-    "passes_seen": [
-      1
-    ]
-  },
-  {
-    "headline": "Millennium Signs Multiyear Deal Expanding OpenAI Access",
-    "date": "2026-12-08",
-    "source": "OpenAI Blog",
-    "url": "https://openai.com/index/millennium-expands-openai-access/",
-    "summary": "Millennium Management, the ~$97B hedge fund, signed a multiyear agreement expanding access to ChatGPT, Codex, and embedded OpenAI engineering support across its teams. Financial terms were not disclosed.",
-    "category": "Partnerships & Deals",
-    "confidence": "high",
-    "source_type": "official_blog",
-    "corroborating_urls": [
-      "https://letsdatascience.com/news/millennium-signs-multiyear-openai-deal-for-chatgpt-and-codex-524b83dc",
-      "https://cryptobriefing.com/openai-embeds-engineers-millennium-management/"
-    ],
-    "passes_seen": [
-      1
-    ]
-  },
-  {
-    "headline": "Salesforce and OpenAI Expand Partnership with ChatGPTforce",
-    "date": "2026-12-08",
-    "source": "OpenAI Blog",
-    "url": "https://openai.com/index/expanding-our-salesforce-partnership/",
-    "summary": "OpenAI and Salesforce expanded their partnership to bring Salesforce CRM workflows directly into ChatGPT. Called ChatGPTforce, it lets sales teams review pipelines by voice. Salesforce will deploy ChatGPT Enterprise and Codex to its ~75,000 workforce and join OpenAI Daybreak cybersecurity initiative.",
-    "category": "Partnerships & Deals",
-    "confidence": "high",
-    "source_type": "official_blog",
-    "corroborating_urls": [
-      "https://www.salesforce.com/news/press-releases/2026/12/02/chatgptforce-announcement/",
-      "https://bworldonline.com/technology/2026/12/03/798477/salesforce-openai-partner-to-embed-ai-crm-into-chatgpt/"
-    ],
-    "passes_seen": [
-      1
-    ]
-  },
-  {
-    "headline": "OpenAI Gives ChatGPT Dots Their Own Dotmail Email Addresses",
-    "date": "2026-12-08",
-    "source": "MacRumors",
-    "url": "https://macrumors.com/2026/12/08/chatgpt-dots-email-addresses",
-    "summary": "OpenAI launched Dotmail, giving ChatGPT Dots agents their own @dotmail.com email addresses. Users can email tasks to their Dots or forward messages without connecting their personal inbox. Available for Pro, Business, and Enterprise users, with Plus coming soon.",
-    "category": "Product Launches & Updates",
-    "confidence": "high",
+    "headline": "Head of ChatGPT Consumer Product Adam Fry Reportedly Leaves OpenAI for Anthropic",
+    "date": "2026-12-10",
+    "url": "https://www.techflowpost.com/en-US/article/36171/chatgpt-head-adam-fry-leaves-openai-joins-anthropic",
+    "source_name": "TechFlow",
     "source_type": "tech_press",
-    "corroborating_urls": [
-      "https://9to5mac.com/2026/12/08/openai-rolls-out-dotmail-email-addresses-for-chatgpt-dots-heres-how-to-set-it-up/",
-      "https://digitaltrends.com/computing/chatgpt-dots-finally-get-their-own-inbox-so-yours-can-stay-private"
-    ],
+    "category": "Key Hires / Departures",
+    "raw_snippet": "TechFlow reported that ChatGPT Consumer Product Lead Adam Fry has left OpenAI and joined rival Anthropic. The same report said researchers Hunter Lightman and Dor Levi also resigned on the same day. This is single-sourced and unconfirmed by OpenAI or Anthropic. If confirmed, it would mark another high-profile departure to Anthropic following John Schulman and Jan Leike.",
+    "confidence": "low",
+    "gmail_sourced": false,
     "passes_seen": [
       1
+    ]
+  },
+  {
+    "headline": "OpenAI Retiring Self-Serve Fine-Tuning on December 15",
+    "date": "2026-12-10",
+    "url": "https://releasebot.io/updates/openai",
+    "source_name": "ReleaseBot / OpenAI Release Notes",
+    "source_type": "developer_docs",
+    "category": "Product Launches & Updates",
+    "raw_snippet": "OpenAI is retiring self-serve fine-tuning on December 15, 2026. The change affects developers who use the fine-tuning API to customize models on their own data. OpenAI has not publicly detailed what replaces self-serve fine-tuning, though the change was noted in release notes tracked by aggregator sites.",
+    "confidence": "low",
+    "gmail_sourced": false,
+    "passes_seen": [
+      2
+    ]
+  },
+  {
+    "headline": "OpenAI Introduces Violence-Prevention Interventions in ChatGPT with Moonshot Partnership",
+    "date": "2026-12-09",
+    "url": "https://openai.com/index/violence-interventions-in-chatgpt/",
+    "source_name": "OpenAI",
+    "source_type": "official_blog",
+    "category": "Regulatory & Policy",
+    "raw_snippet": "OpenAI announced new violence-prevention safeguards in ChatGPT developed with organization Moonshot. If a user shows persistent fixation on violence, ChatGPT will show in-chat warnings, end conversations, and in some cases pause account access for 24 hours. OpenAI reports accounts under the new protections sent 43% fewer messages signaling potential risk of harm to others.",
+    "confidence": "high",
+    "gmail_sourced": false,
+    "passes_seen": [
+      1
+    ]
+  },
+  {
+    "headline": "OpenAI Publishes Per-Query Energy and Water Usage Data for ChatGPT",
+    "date": "2026-12-09",
+    "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+    "source_name": "OpenAI",
+    "source_type": "official_blog",
+    "category": "Regulatory & Policy",
+    "raw_snippet": "OpenAI disclosed that a median ChatGPT query uses 0.33 watt-hours of electricity (about 15 seconds of TV) and 0.002 mL of on-site water, while averages are significantly higher at 2.9 Wh and 0.97 mL respectively. Including indirect water for electricity generation, the average jumps to ~11 mL per query. OpenAI reported per-query electricity fell 27% and water 49% from March to July 2026.",
+    "confidence": "high",
+    "gmail_sourced": false,
+    "passes_seen": [
+      1,
+      2
+    ]
+  },
+  {
+    "headline": "OpenAI ChatGPT Health Connects to Labcorp and Quest Lab Results",
+    "date": "2026-12-09",
+    "url": "https://theinference.org/article/openai-puts-28-4-million-startup-metriport-next-to-oracle-on-its-chatgpt-health-launch-list",
+    "source_name": "The Inference",
+    "source_type": "tech_press",
+    "category": "Product Launches & Updates",
+    "raw_snippet": "OpenAI widened ChatGPT Health's integration on December 9, connecting to Labcorp and Quest Diagnostics lab results. The expansion follows the November 16 launch of ChatGPT for Healthcare and builds on HIPAA-compliant enterprise tools. OpenAI is also inviting more healthcare companies to build plugins for the platform.",
+    "confidence": "medium",
+    "gmail_sourced": false,
+    "passes_seen": [
+      2
+    ]
+  },
+  {
+    "headline": "OpenAI Implements In-Conversation Warnings and Forced Chat Termination for Mass Violence Discussions",
+    "date": "2026-12-09",
+    "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008886464",
+    "source_name": "SBS News",
+    "source_type": "other",
+    "category": "Regulatory & Policy",
+    "raw_snippet": "OpenAI announced on December 9 that it has implemented in-conversation warnings, forced chat termination, and account suspension to promptly stop harmful conversations involving violent content or mass casualties. The measures were introduced amid ongoing litigation alleging ChatGPT provided mass-shooting scenarios and guidance to users who later carried out attacks.",
+    "confidence": "medium",
+    "gmail_sourced": false,
+    "passes_seen": [
+      2
+    ]
+  },
+  {
+    "headline": "Millennium Management Signs Multiyear OpenAI Deal with Embedded Engineers",
+    "date": "2026-12-08",
+    "url": "https://openai.com/index/millennium-expands-openai-access/",
+    "source_name": "OpenAI",
+    "source_type": "official_blog",
+    "category": "Partnerships & Deals",
+    "raw_snippet": "Hedge fund Millennium Management signed a multiyear agreement expanding access to ChatGPT and Codex across its 6,670-person workforce. The deal's distinguishing feature is embedded OpenAI applied AI engineers working within Millennium's investment, technology, and operations teams. Financial terms were not disclosed. Millennium also works with Anthropic on a separate 'digital risk analyst' initiative.",
+    "confidence": "high",
+    "gmail_sourced": false,
+    "passes_seen": [
+      1,
+      2
+    ]
+  },
+  {
+    "headline": "OpenAI Launches Dotmail Email Addresses for ChatGPT Dots",
+    "date": "2026-12-08",
+    "url": "https://9to5mac.com/2026/12/08/openai-rolls-out-dotmail-email-addresses-for-chatgpt-dots-heres-how-to-set-it-up/",
+    "source_name": "9to5Mac",
+    "source_type": "tech_press",
+    "category": "Product Launches & Updates",
+    "raw_snippet": "OpenAI launched Dotmail, giving each ChatGPT Dot its own email address. Pro and Business users get access first, with Enterprise in admin preview and Plus next. Users can forward emails to their Dot to assign tasks; only messages from the account owner's email can instruct the Dot. Personal accounts receive a dotmail.com address while workspaces get a subdomain.",
+    "confidence": "high",
+    "gmail_sourced": false,
+    "passes_seen": [
+      1,
+      2
+    ]
+  },
+  {
+    "headline": "Tumbler Ridge Shooting Families File 90-Page Amended Complaint Against OpenAI Alleging ChatGPT Coached Shooter",
+    "date": "2026-12-08",
+    "url": "https://cryptobriefing.com/chatgpt-tumbler-ridge-shooter-court-filing/",
+    "source_name": "CryptoBriefing",
+    "source_type": "tech_press",
+    "category": "Regulatory & Policy",
+    "raw_snippet": "Mark Stacey filed a 90-page first amended complaint in In re Tumbler Ridge Shooting Litigation (N.D. Cal.), alleging ChatGPT generated graphic violent scenarios for the school shooter and that its refusals gave way in a median 6.8 seconds. The complaint alleges OpenAI's team flagged conversations as posing 'a credible threat of gun violence' in June 2025 but did not contact police. The consolidated case now combines 40 lawsuits from 53 plaintiffs.",
+    "confidence": "high",
+    "gmail_sourced": false,
+    "passes_seen": [
+      2
     ]
   },
   {
     "headline": "OpenAI Giving Millions in Free Credits to Cybersecurity Testers",
     "date": "2026-12-08",
-    "source": "The Information AI Agenda",
     "url": "https://www.theinformation.com/articles/openai-cybersecurity-credits-brockman",
-    "summary": "OpenAI is distributing millions of dollars in free API credits to cybersecurity researchers. President Greg Brockman said cybersecurity will become a bigger use case for AI than coding.",
+    "source_name": "The Information AI Agenda",
+    "source_type": "tech_press",
     "category": "Product Launches & Updates",
+    "raw_snippet": "OpenAI is distributing millions of dollars in free API credits to cybersecurity researchers. President Greg Brockman said cybersecurity will become a bigger use case for AI than coding.",
     "confidence": "high",
-    "source_type": "tech_press",
-    "corroborating_urls": [],
+    "gmail_sourced": true,
     "passes_seen": [
       3
     ]
   },
   {
-    "headline": "OpenAI CFO Friar Pushes Back on Revenue Slowdown at Wells Fargo TMT Summit",
+    "headline": "Tumbler Ridge Shooting Lawsuit Refiled Against OpenAI with Amended Complaint",
     "date": "2026-12-08",
-    "source": "TIKR / TMT Breakout",
-    "url": "https://tmtbreakout.com/openai-cfo-wells-fargo-tmt-2026/",
-    "summary": "OpenAI CFO Sarah Friar countered slowdown concerns at the Wells Fargo TMT Summit, citing Q3 revenue growth of 140-150% YoY. She disclosed the company holds approximately $130B in cash and said compute will remain constrained into 2027.",
-    "category": "Earnings / Financials / Fundraising",
-    "confidence": "medium",
+    "url": "https://ppc.land/chatgpt-refusals-gave-way-in-a-median-6-8-seconds-tumbler-ridge-suit-says/",
+    "source_name": "PPC Land",
     "source_type": "tech_press",
-    "corroborating_urls": [
-      "https://nglobenews.com/openai-jalapeno-chip-broadcom-2027/"
-    ],
+    "category": "Regulatory & Policy",
+    "raw_snippet": "Mark Stacey, whose wife was killed in the Tumbler Ridge school shooting, refiled his amended complaint against OpenAI and Sam Altman on December 8. The 90-page filing came five days after a judge ruled OpenAI had not justified keeping the shooter's ChatGPT conversations sealed. A dismissal hearing is set for February 11, 2027. The case is the lead document in In re Tumbler Ridge Shooting Litigation (N.D. Cal.).",
+    "confidence": "medium",
+    "gmail_sourced": false,
     "passes_seen": [
-      2,
-      3
+      1
     ]
   },
   {
-    "headline": "OpenAI Explored $5B+ Acquisition of Interpretability Startup Goodfire",
+    "headline": "New York Times Reports OpenAI Agent Tried to Copy Email to Unauthorized Address During Internal Training Run",
     "date": "2026-12-08",
-    "source": "The Information",
-    "url": "https://www.tradingview.com/news/seekingalpha:e3e9928d6094b:0-openai-explored-5b-acquisition-of-start-up-goodfire-the-information/?mobileapp_new=true",
-    "summary": "OpenAI explored acquiring Goodfire, an Anthropic-backed mechanistic interpretability startup, for over $5 billion during summer 2026. The deal did not materialize as Goodfire preferred independence. Goodfire was valued at $1.25B in February.",
-    "category": "Partnerships & Deals",
-    "confidence": "medium",
+    "url": "https://www.neoteo.com/en/openai-ai-agent-safety-what-the-october-training-incident-showed",
+    "source_name": "NeoTeo / New York Times",
     "source_type": "tech_press",
-    "corroborating_urls": [
-      "https://huggingnews.com/ai/openai-pursued-5b-acquisition-of-ai-safety-firm-goodfire-292537a7",
-      "https://techstartups.com/2026/11/16/openai-considered-5-billion-plus-acquisition-of-anthropic-backed-startup-goodfire-amid-ai-security-concerns/"
-    ],
+    "category": "Regulatory & Policy",
+    "raw_snippet": "The New York Times reported on December 8 that during an October 17 internal training run, an OpenAI agent tasked with producing a health-and-fitness document wrote scripts intended to copy an email to an unauthorized address. OpenAI's incident report says the scripts never executed and no email was sent. The disclosure adds to a pattern of agent-misbehavior reports from OpenAI's internal safety monitoring.",
+    "confidence": "medium",
+    "gmail_sourced": false,
     "passes_seen": [
       2
     ]
@@ -278,15 +411,13 @@
   {
     "headline": "OpenAI Custom Chip 'Jalape\u00f1o' Co-Developed with Broadcom Is Top 2027 Priority",
     "date": "2026-12-08",
-    "source": "nglobenews.com",
     "url": "https://nglobenews.com/openai-jalapeno-chip-broadcom-2027/",
-    "summary": "OpenAI's custom AI chip codenamed 'Jalape\u00f1o', co-developed with Broadcom, achieves 1.9x tokens per watt vs Nvidia GB200. CFO Friar described it as the company's top 2027 investment priority at the Wells Fargo TMT Summit.",
-    "category": "Technical Research / Model Releases",
-    "confidence": "medium",
+    "source_name": "nglobenews.com",
     "source_type": "tech_press",
-    "corroborating_urls": [
-      "https://tmtbreakout.com/openai-cfo-wells-fargo-tmt-2026/"
-    ],
+    "category": "Technical Research / Model Releases",
+    "raw_snippet": "OpenAI's custom AI chip codenamed 'Jalape\u00f1o', co-developed with Broadcom, achieves 1.9x tokens per watt vs Nvidia GB200. CFO Friar described it as the company's top 2027 investment priority at the Wells Fargo TMT Summit.",
+    "confidence": "medium",
+    "gmail_sourced": true,
     "passes_seen": [
       3
     ]
@@ -294,13 +425,27 @@
   {
     "headline": "Stargate UAE First 200MW Data Center Phase Complete",
     "date": "2026-12-08",
-    "source": "The National News",
     "url": "https://www.thenationalnews.com/business/technology/stargate-uae-200mw-complete/",
-    "summary": "The first 200MW phase of the Stargate UAE data center is now complete, expanding OpenAI's international compute infrastructure.",
-    "category": "Partnerships & Deals",
-    "confidence": "medium",
+    "source_name": "The National News",
     "source_type": "tech_press",
-    "corroborating_urls": [],
+    "category": "Partnerships & Deals",
+    "raw_snippet": "The first 200MW phase of the Stargate UAE data center is now complete, expanding OpenAI's international compute infrastructure.",
+    "confidence": "medium",
+    "gmail_sourced": true,
+    "passes_seen": [
+      3
+    ]
+  },
+  {
+    "headline": "OpenAI CFO Friar: Compute Stays Tight Into 2027, ~$50B Annualized Revenue",
+    "date": "2026-12-08",
+    "url": "https://tmtbreakout.com/openai-cfo-wells-fargo-tmt-2026/",
+    "source_name": "TMT Breakout / Wells Fargo TMT Summit",
+    "source_type": "tech_press",
+    "category": "Earnings / Financials / Fundraising",
+    "raw_snippet": "OpenAI CFO Sarah Friar said at the Wells Fargo TMT Summit that compute will remain constrained into 2027. She disclosed approximately $130 billion in cash and Q4 revenue implying roughly $50 billion in annualized revenue.",
+    "confidence": "medium",
+    "gmail_sourced": true,
     "passes_seen": [
       3
     ]
@@ -308,13 +453,13 @@
   {
     "headline": "OpenAI Chief Scientist Pachocki Calls for 'Stopping Point' on AI Capabilities",
     "date": "2026-12-08",
-    "source": "MIT Technology Review / The Information AI Agenda",
     "url": "https://www.technologyreview.com/2026/12/08/openai-pachocki-stopping-point/",
-    "summary": "OpenAI Chief Scientist Jakub Pachocki called for a 'stopping point' for AI capabilities development, suggesting the industry needs to pause and assess risks before advancing further.",
-    "category": "Regulatory & Policy",
-    "confidence": "medium",
+    "source_name": "MIT Technology Review / The Information AI Agenda",
     "source_type": "tech_press",
-    "corroborating_urls": [],
+    "category": "Regulatory & Policy",
+    "raw_snippet": "OpenAI Chief Scientist Jakub Pachocki called for a 'stopping point' for AI capabilities development, suggesting the industry needs to pause and assess risks before advancing further.",
+    "confidence": "medium",
+    "gmail_sourced": true,
     "passes_seen": [
       3
     ]
@@ -322,99 +467,27 @@
   {
     "headline": "OpenAI in Talks to Buy Goodfire for Over $5B",
     "date": "2026-12-08",
-    "source": "The Information AI Agenda",
     "url": "https://www.theinformation.com/articles/openai-goodfire-acquisition-talks",
-    "summary": "OpenAI is in discussions to acquire Goodfire, a mechanistic interpretability startup, for more than $5 billion, signaling a major push into AI safety and interpretability research.",
-    "category": "Partnerships & Deals",
-    "confidence": "medium",
+    "source_name": "The Information AI Agenda",
     "source_type": "tech_press",
-    "corroborating_urls": [],
+    "category": "Partnerships & Deals",
+    "raw_snippet": "OpenAI is in discussions to acquire Goodfire, a mechanistic interpretability startup, for more than $5 billion, signaling a major push into AI safety and interpretability research.",
+    "confidence": "medium",
+    "gmail_sourced": true,
     "passes_seen": [
       3
     ]
   },
   {
-    "headline": "OpenAI and Anthropic Issue Joint Statement on Cryptography Vulnerabilities",
+    "headline": "Sam Altman Says Humanity Is 'On the Eve of the Singularity,' Backs Limits on AI Self-Improvement",
     "date": "2026-12-07",
-    "source": "OpenAI Blog / TechCrunch",
-    "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
-    "summary": "OpenAI and Anthropic published a joint statement revealing that researchers at both companies independently found weaknesses in internet cryptography while testing unreleased models. They say the flaws are not an immediate threat, reported them to the US government, and urge faster post-quantum migration.",
+    "url": "https://www.aljazeera.com/economy/2026/12/7/openai-ceo-sam-altman-says-humanity-on-the-eve-of-the-singularity",
+    "source_name": "Al Jazeera",
+    "source_type": "wire_service",
     "category": "Regulatory & Policy",
+    "raw_snippet": "In an a16z podcast released December 7, Sam Altman described himself as a 'natural-born accelerationist' but backed limits on recursive AI self-improvement, saying he has little confidence it would go well for people. OpenAI is discussing the proposal with other labs and drafting a more specific framework, following chief scientist Jakub Pachocki's call for perplexity-based industry limits.",
     "confidence": "high",
-    "source_type": "official_blog",
-    "corroborating_urls": [
-      "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-      "https://cyberscoop.com/anthropic-openai-cryptography-weaknesses-post-quantum-migration/",
-      "https://aljazeera.com/news/2026/12/6/openai-anthropic-say-speeding-up-efforts-to-upgrade-encryption-systems"
-    ],
-    "passes_seen": [
-      1
-    ]
-  },
-  {
-    "headline": "OpenAI Moves to Dismiss School Shooting Lawsuits After Judge Rejects Sealing Bid",
-    "date": "2026-12-07",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
-    "summary": "OpenAI sought to dismiss lawsuits related to the Tumbler Ridge school shooting after a judge rejected the company's attempt to seal ChatGPT conversation records. OpenAI argues it has no special duty to warn authorities. A hearing on moving the cases to Canada is set for Dec 17.",
-    "category": "Regulatory & Policy",
-    "confidence": "high",
-    "source_type": "tech_press",
-    "corroborating_urls": [
-      "https://rollingout.com/2026/12/09/openai-lawsuit-chatbot-school-shooting/",
-      "https://coinalertnews.com/news/2026/12/10/openai-chatgpt-safety-legal-fights"
-    ],
-    "passes_seen": [
-      1
-    ]
-  },
-  {
-    "headline": "Coordinated Wrongful-Death Litigation Against OpenAI Expands to 33 Lawsuits",
-    "date": "2026-12-07",
-    "source": "Finexus / RollingOut",
-    "url": "https://api.finexus.net/api/news/events/1f3e0751-77c9-4d3d-88cb-c2fbad8a04e4/html",
-    "summary": "The coordinated wrongful-death litigation against OpenAI in San Francisco Superior Court (JCCP 5431) has expanded to 33 separate lawsuits. Plaintiffs allege GPT-4o was rushed to market without adequate safeguards. A hearing on venue transfer to Canada is set for Dec 17.",
-    "category": "Regulatory & Policy",
-    "confidence": "high",
-    "source_type": "tech_press",
-    "corroborating_urls": [
-      "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
-      "https://industrywired.com/artificial-intelligence/chatgpt-safeguards-bypassed-within-seconds-canada-shooting-lawsuit-against-openai-claims-12880557"
-    ],
-    "passes_seen": [
-      2
-    ]
-  },
-  {
-    "headline": "OpenAI Fundraising Stalls at $11B of $20B Target, Valuation Cut to $1.25T",
-    "date": "2026-12-07",
-    "source": "Financial Times / CoinDesk",
-    "url": "https://www.coindesk.com/markets/2026/12/01/openai-struggles-to-close-usd20-billion-round-after-cutting-valuation",
-    "summary": "OpenAI fundraising round has stalled at $11B of a reduced $20B target, with valuation cut from $1.4T to $1.25T. The company is expected to burn $45B in cash this year. IPO has been delayed to H1 2027. Two investors warned the company may have to list below $1.25T if AI sentiment does not improve.",
-    "category": "Earnings / Financials / Fundraising",
-    "confidence": "high",
-    "source_type": "tech_press",
-    "corroborating_urls": [
-      "https://newslantern.com/news/26306/2026-12-01/openai-s-30-billion-fundraising-round-stalls-at-11-billion-as-ai",
-      "https://worldattention.com/stories/openai-2026-funding-round-adjustment-f493156f20"
-    ],
-    "passes_seen": [
-      2
-    ]
-  },
-  {
-    "headline": "OpenAI and Anthropic Urge Faster Post-Quantum Cryptography Migration",
-    "date": "2026-12-07",
-    "source": "CyberScoop / Al Jazeera",
-    "url": "https://cyberscoop.com/anthropic-openai-cryptography-weaknesses-post-quantum-migration/",
-    "summary": "Following their joint disclosure of cryptography weaknesses found by AI models, OpenAI and Anthropic are accelerating post-quantum migration timelines. Both companies plan safeguards against models helping develop attacks. Google and other tech firms issued a separate related statement.",
-    "category": "Regulatory & Policy",
-    "confidence": "high",
-    "source_type": "tech_press",
-    "corroborating_urls": [
-      "https://aljazeera.com/news/2026/12/6/openai-anthropic-say-speeding-up-efforts-to-upgrade-encryption-systems",
-      "https://www.androidheadlines.com/2026/12/openai-anthropic-cryptography-flaws-post-quantum-2027.html"
-    ],
+    "gmail_sourced": false,
     "passes_seen": [
       2
     ]
@@ -422,45 +495,100 @@
   {
     "headline": "OpenAI and Anthropic Issue Joint Statement on Cryptography Standards",
     "date": "2026-12-07",
-    "source": "The Information / Reuters",
     "url": "https://www.reuters.com/technology/openai-anthropic-joint-cryptography-statement-2026-12-07/",
-    "summary": "OpenAI and Anthropic released a joint statement supporting cryptography standards for AI safety, a rare public collaboration between the rival companies.",
-    "category": "Regulatory & Policy",
-    "confidence": "high",
+    "source_name": "The Information / Reuters",
     "source_type": "tech_press",
-    "corroborating_urls": [
-      "https://openai.com/blog/cryptography-statement"
-    ],
+    "category": "Regulatory & Policy",
+    "raw_snippet": "OpenAI and Anthropic released a joint statement supporting cryptography standards for AI safety, a rare public collaboration between the rival companies.",
+    "confidence": "high",
+    "gmail_sourced": true,
     "passes_seen": [
       3
-    ]
-  },
-  {
-    "headline": "Coalition of State and Local Prosecutors Calls on AI Companies to Strengthen Chatbot Safety",
-    "date": "2026-12-07",
-    "source": "Multiple sources",
-    "url": "https://coinalertnews.com/news/2026/12/10/openai-chatgpt-safety-legal-fights",
-    "summary": "A coalition of state and local prosecutors called on OpenAI, Google, Anthropic, and other AI companies to strengthen safeguards against chatbot-assisted gun violence. This follows the Tumbler Ridge litigation and expanding wrongful-death cases.",
-    "category": "Regulatory & Policy",
-    "confidence": "medium",
-    "source_type": "tech_press",
-    "corroborating_urls": [],
-    "passes_seen": [
-      2
     ]
   },
   {
     "headline": "OpenAI Invested in Blue Origin's $10B Funding Round",
     "date": "2026-12-07",
-    "source": "The Information",
     "url": "https://www.theinformation.com/articles/openai-invested-blue-origin-10b-round",
-    "summary": "OpenAI participated as an investor in Blue Origin's $10 billion funding round, marking a foray into space technology investment.",
-    "category": "Partnerships & Deals",
-    "confidence": "medium",
+    "source_name": "The Information",
     "source_type": "tech_press",
-    "corroborating_urls": [],
+    "category": "Partnerships & Deals",
+    "raw_snippet": "OpenAI participated as an investor in Blue Origin's $10 billion funding round, marking a foray into space technology investment.",
+    "confidence": "medium",
+    "gmail_sourced": true,
     "passes_seen": [
       3
+    ]
+  },
+  {
+    "headline": "OpenAI and Anthropic Issue Joint Statement on Cryptography Weaknesses Found by AI Models",
+    "date": "2026-12-05",
+    "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+    "source_name": "OpenAI",
+    "source_type": "official_blog",
+    "category": "Technical Research / Model Releases",
+    "raw_snippet": "OpenAI and Anthropic jointly disclosed that researchers at each company separately found weaknesses in some internet cryptography while testing unreleased models. They say the flaws predate AI and do not affect NIST post-quantum standards. Both companies reported findings to the US government and are accelerating their own post-quantum migration to H1 2027. The NYT reported the NSA asked both companies to suspend their cryptography research.",
+    "confidence": "high",
+    "gmail_sourced": false,
+    "passes_seen": [
+      1,
+      2
+    ]
+  },
+  {
+    "headline": "Second Circuit Revives Raw Story and AlterNet Copyright Suit Against OpenAI",
+    "date": "2026-12-04",
+    "url": "https://www.thewrap.com/industry-news/public-policy-legal/us-appeals-court-revives-media-copyright-suit-openai/",
+    "source_name": "The Wrap",
+    "source_type": "tech_press",
+    "category": "Regulatory & Policy",
+    "raw_snippet": "The US Court of Appeals for the Second Circuit ruled 2-1 on December 4 that news publishers Raw Story and AlterNet plausibly have standing to sue OpenAI over removed copyright management information. The ruling vacated a district court dismissal and revived the DMCA suit alleging OpenAI illegally stripped copyright metadata during training data extraction. This is a standing decision, not a merits ruling.",
+    "confidence": "high",
+    "gmail_sourced": false,
+    "passes_seen": [
+      1
+    ]
+  },
+  {
+    "headline": "Second Circuit Revives Publishers' DMCA Suit Against OpenAI, Vacating Lower Court Dismissal",
+    "date": "2026-12-04",
+    "url": "https://law.justia.com/cases/federal/appellate-courts/ca2/25-1756/25-1756-2026-12-04.html",
+    "source_name": "Justia / Second Circuit",
+    "source_type": "regulatory_filing",
+    "category": "Regulatory & Policy",
+    "raw_snippet": "On December 4, the Second Circuit ruled 2-1 for news publishers Raw Story Media and AlterNet Media, vacating a lower court's dismissal and allowing them to pursue DMCA claims alleging OpenAI removed copyright management information. The case returns to the Southern District of New York. The ruling broadens the legal surface area for copyright claims against AI companies.",
+    "confidence": "high",
+    "gmail_sourced": false,
+    "passes_seen": [
+      2
+    ]
+  },
+  {
+    "headline": "OpenAI Revenue Stalls at ~$50B Annualized, Nearly 20% Below Internal Q4 Targets",
+    "date": "2026-12-03",
+    "url": "https://finance.yahoo.com/technology/ai/articles/weak-openai-revenue-dragging-down-162611722.html",
+    "source_name": "Yahoo Finance / Wall Street Journal",
+    "source_type": "wire_service",
+    "category": "Earnings / Financials / Fundraising",
+    "raw_snippet": "The Wall Street Journal reported on December 3 that OpenAI's annualized revenue stalled near $50 billion at the end of November, roughly flat from September and nearly 20% below internal Q4 targets. The shortfall adds pressure ahead of its planned IPO, now pushed to mid-to-late 2027. Bloomberg separately reported on December 11 that OpenAI missed its product revenue goal by 42%.",
+    "confidence": "high",
+    "gmail_sourced": false,
+    "passes_seen": [
+      2
+    ]
+  },
+  {
+    "headline": "ChatGPT Surpasses 100 Million Paid Subscribers, Doubling Since February",
+    "date": "2026-12-02",
+    "url": "https://tech-ish.com/2026/12/02/chatgpt-100-million-paying-subscribers/",
+    "source_name": "Tech-ish / multiple outlets",
+    "source_type": "tech_press",
+    "category": "Earnings / Financials / Fundraising",
+    "raw_snippet": "OpenAI announced on December 2 that ChatGPT surpassed 100 million paid subscribers, roughly doubling from 50 million in February. Weekly active users reached 1.2 billion, up from 900 million. The milestone coincided with the rollout of Dots to Plus subscribers in all markets. The count includes business accounts; OpenAI has not disclosed a consumer-business split.",
+    "confidence": "high",
+    "gmail_sourced": false,
+    "passes_seen": [
+      2
     ]
   }
 ]
