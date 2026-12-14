@@ -1,6 +1,1 @@
-{
-  "status": "skipped",
-  "reason": "Vercel proxy (ai-map-cyan.vercel.app) blocked by cloud environment network policy (HTTP 403)",
-  "timestamp": "2026-12-14T16:55:00Z",
-  "note": "25 verified items across all 6 categories from 3-pass reporter pipeline; gap check is secondary quality gate"
-}
+[]
