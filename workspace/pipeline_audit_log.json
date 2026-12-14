@@ -567,5 +567,87 @@
         "high_total": 18
       }
     }
+  },
+  {
+    "run_id": "run_20261214T164841",
+    "run_date": "2026-12-14T16:48:41.515948",
+    "steps": {
+      "reporter": {
+        "items_produced": 42,
+        "confidence_breakdown": {
+          "high": 26,
+          "medium": 14,
+          "low": 2
+        },
+        "source_type_counts": {
+          "tech_press": 32,
+          "developer_docs": 2,
+          "official_blog": 4,
+          "other": 1,
+          "wire_service": 2,
+          "regulatory_filing": 1
+        },
+        "gmail_sourced_count": 9
+      },
+      "curator": {
+        "items_in": 42,
+        "items_kept": 25,
+        "items_cut": 17,
+        "cut_reasons": {
+          "Analysis piece (Morningstar), not news. IPO delay already covered in October digest; core revenue-miss data captured in TechCrunch item": 1,
+          "Outside target week (Dec 3) and duplicate of Dec 11 TechCrunch revenue-miss item": 1,
+          "Outside target week (Dec 2)": 1,
+          "Clustering duplicate: same event (Ive device delay), less detail than PYMNTS": 1,
+          "Incremental developer API update; same-week GPT-6.3 launch item captures the flagship story": 1,
+          "Clustering duplicate: same event (fine-tuning shutdown), less detail than eWeek": 1,
+          "Too speculative \u2014 exploratory meeting with no confirmed investment, deal, or timeline": 1,
+          "Thin single-source item (gmail-sourced, medium confidence). Not core to OpenAI business or IB coverage scope": 1,
+          "Clustering duplicate: same event (violence interventions), official OpenAI blog is more authoritative": 1,
+          "Clustering duplicate: same event (Tumbler Ridge complaint), CryptoBriefing has more detail": 1,
+          "Clustering duplicate: same event (cryptography joint statement), OpenAI blog is the primary source": 1,
+          "Outside target week (Dec 4)": 2,
+          "Clustering duplicate: same event (Kiran Mani departure), less detail than Inc42": 1,
+          "Low confidence, single-sourced from minor outlet. Unconfirmed by either company": 1,
+          "Clustering duplicate: same event (math manuscripts), less detail than Unite.AI": 1,
+          "Clustering duplicate: same event (GPT-6.3 launch), Fortune has comparable depth": 1
+        },
+        "source_diversity_warning": "80% of curated items are tech_press. Official sources present (4 items) but source type diversity is concentrated.",
+        "items_with_corroboration_2plus": 9
+      },
+      "coverage_auditor": {
+        "verdict": "sufficient",
+        "curated_count": 25,
+        "coverage_floor": 7,
+        "empty_categories": [],
+        "thin_categories": []
+      },
+      "backfill_reporter": {
+        "ran": false,
+        "items_found": 0,
+        "backfill_sourced_count": 0
+      },
+      "fact_checker": {
+        "items_in": 25,
+        "items_verified": 25,
+        "items_rejected": 0,
+        "rejection_reasons": [],
+        "url_200_count": 0,
+        "url_403_count": 25,
+        "url_other_count": 0
+      },
+      "editor_in_chief": {
+        "items_in_digest": 25,
+        "historical_dedup_check_run": true
+      },
+      "gap_checker": {
+        "ran": false,
+        "items_found": 0
+      },
+      "confidence_calibration": {
+        "ran": true,
+        "well_calibrated": true,
+        "high_total": 26
+      }
+    }
   }
 ]

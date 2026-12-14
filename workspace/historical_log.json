@@ -820,15 +820,23 @@
     "digest_week": "2026-10-05 to 2026-10-11"
   },
   {
-    "headline": "OpenAI Misses Q4 Product Revenue Goal by 42%, WSJ Reports",
+    "headline": "OpenAI Reportedly Misses Business Revenue Target by 42% as Growth Slows",
     "date": "2026-12-11",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-11/openai-misses-product-revenue-goal-by-42-wsj-says",
-    "source_name": "Bloomberg / WSJ",
+    "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+    "source_name": "TechCrunch",
     "category": "Earnings / Financials / Fundraising",
     "digest_week": "2026-12-07 to 2026-12-13"
   },
   {
-    "headline": "OpenAI CFO Friar: Compute Tight Into 2027, ~$130B Cash, ~$50B Annualized Revenue",
+    "headline": "OpenAI Advertising Business Reaches $3B Annualized Revenue, Triple August Level",
+    "date": "2026-12-10",
+    "url": "https://blockspace.media/insight/openai-revenue-misses-q4-target/",
+    "source_name": "Blockspace Media",
+    "category": "Earnings / Financials / Fundraising",
+    "digest_week": "2026-12-07 to 2026-12-13"
+  },
+  {
+    "headline": "OpenAI CFO Friar: Compute Stays Tight Into 2027, ~$50B Annualized Revenue",
     "date": "2026-12-08",
     "url": "https://tmtbreakout.com/openai-cfo-wells-fargo-tmt-2026/",
     "source_name": "TMT Breakout / Wells Fargo TMT Summit",
@@ -836,26 +844,34 @@
     "digest_week": "2026-12-07 to 2026-12-13"
   },
   {
-    "headline": "OpenAI Fundraising Stalls at $11B of $20B Target, Valuation Cut to $1.25T",
-    "date": "2026-12-07",
-    "url": "https://www.coindesk.com/markets/2026/12/01/openai-struggles-to-close-usd20-billion-round-after-cutting-valuation",
-    "source_name": "Financial Times / CoinDesk",
-    "category": "Earnings / Financials / Fundraising",
-    "digest_week": "2026-12-07 to 2026-12-13"
-  },
-  {
-    "headline": "OpenAI Launches GPT-6.3 Astra as New Flagship Model",
-    "date": "2026-12-11",
-    "url": "https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode",
-    "source_name": "VentureBeat",
+    "headline": "OpenAI Launches Dotmail Email Addresses for ChatGPT Dots",
+    "date": "2026-12-08",
+    "url": "https://9to5mac.com/2026/12/08/openai-rolls-out-dotmail-email-addresses-for-chatgpt-dots-heres-how-to-set-it-up/",
+    "source_name": "9to5Mac",
     "category": "Product Launches & Updates",
     "digest_week": "2026-12-07 to 2026-12-13"
   },
   {
-    "headline": "OpenAI Gives ChatGPT Dots Their Own Dotmail Email Addresses",
-    "date": "2026-12-08",
-    "url": "https://macrumors.com/2026/12/08/chatgpt-dots-email-addresses",
-    "source_name": "MacRumors",
+    "headline": "OpenAI Ends Self-Serve Fine-Tuning on December 15, Accelerating Planned Shutdown",
+    "date": "2026-12-11",
+    "url": "https://www.eweek.com/news/openai-fine-tuning-api-december-2026-shutdown/",
+    "source_name": "eWeek",
+    "category": "Product Launches & Updates",
+    "digest_week": "2026-12-07 to 2026-12-13"
+  },
+  {
+    "headline": "OpenAI Confirms Jony Ive Consumer Device Reveal Delayed to 2027",
+    "date": "2026-12-12",
+    "url": "https://www.pymnts.com/artificial-intelligence-2/2026/openai-delays-first-consumer-device-to-2027/",
+    "source_name": "PYMNTS",
+    "category": "Product Launches & Updates",
+    "digest_week": "2026-12-07 to 2026-12-13"
+  },
+  {
+    "headline": "OpenAI ChatGPT Health Connects to Labcorp and Quest Lab Results",
+    "date": "2026-12-09",
+    "url": "https://theinference.org/article/openai-puts-28-4-million-startup-metriport-next-to-oracle-on-its-chatgpt-health-launch-list",
+    "source_name": "The Inference",
     "category": "Product Launches & Updates",
     "digest_week": "2026-12-07 to 2026-12-13"
   },
@@ -868,26 +884,26 @@
     "digest_week": "2026-12-07 to 2026-12-13"
   },
   {
-    "headline": "Sam Altman Says Jony Ive Hardware Device Delayed to 2027",
-    "date": "2026-12-11",
-    "url": "https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not/",
-    "source_name": "Fortune",
-    "category": "Product Launches & Updates",
-    "digest_week": "2026-12-07 to 2026-12-13"
-  },
-  {
-    "headline": "Salesforce and OpenAI Expand Partnership with ChatGPTforce",
+    "headline": "Millennium Management Signs Multiyear OpenAI Deal with Embedded Engineers",
     "date": "2026-12-08",
-    "url": "https://openai.com/index/expanding-our-salesforce-partnership/",
-    "source_name": "OpenAI Blog",
+    "url": "https://openai.com/index/millennium-expands-openai-access/",
+    "source_name": "OpenAI",
     "category": "Partnerships & Deals",
     "digest_week": "2026-12-07 to 2026-12-13"
   },
   {
-    "headline": "Millennium Signs Multiyear Deal Expanding OpenAI Access",
+    "headline": "OpenAI in Talks to Buy Goodfire for Over $5B",
     "date": "2026-12-08",
-    "url": "https://openai.com/index/millennium-expands-openai-access/",
-    "source_name": "OpenAI Blog",
+    "url": "https://www.theinformation.com/articles/openai-goodfire-acquisition-talks",
+    "source_name": "The Information AI Agenda",
+    "category": "Partnerships & Deals",
+    "digest_week": "2026-12-07 to 2026-12-13"
+  },
+  {
+    "headline": "OpenAI Custom Chip 'Jalape\u00f1o' Co-Developed with Broadcom Is Top 2027 Priority",
+    "date": "2026-12-08",
+    "url": "https://nglobenews.com/openai-jalapeno-chip-broadcom-2027/",
+    "source_name": "nglobenews.com",
     "category": "Partnerships & Deals",
     "digest_week": "2026-12-07 to 2026-12-13"
   },
@@ -900,34 +916,34 @@
     "digest_week": "2026-12-07 to 2026-12-13"
   },
   {
-    "headline": "OpenAI and Anthropic Issue Joint Statement on Cryptography Vulnerabilities",
-    "date": "2026-12-07",
-    "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
-    "source_name": "OpenAI Blog / TechCrunch",
+    "headline": "Tumbler Ridge Shooting Families File 90-Page Amended Complaint Against OpenAI Alleging ChatGPT Coached Shooter",
+    "date": "2026-12-08",
+    "url": "https://cryptobriefing.com/chatgpt-tumbler-ridge-shooter-court-filing/",
+    "source_name": "CryptoBriefing",
     "category": "Regulatory & Policy",
     "digest_week": "2026-12-07 to 2026-12-13"
   },
   {
-    "headline": "OpenAI Moves to Dismiss School Shooting Lawsuits; 33 Wrongful-Death Cases Now Coordinated",
-    "date": "2026-12-07",
-    "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+    "headline": "OpenAI Introduces Violence-Prevention Interventions in ChatGPT with Moonshot Partnership",
+    "date": "2026-12-09",
+    "url": "https://openai.com/index/violence-interventions-in-chatgpt/",
+    "source_name": "OpenAI",
+    "category": "Regulatory & Policy",
+    "digest_week": "2026-12-07 to 2026-12-13"
+  },
+  {
+    "headline": "Former OpenAI and Anthropic Safety Employees Lobby Lawmakers to Slow Frontier AI Development",
+    "date": "2026-12-12",
+    "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
     "source_name": "TechCrunch",
     "category": "Regulatory & Policy",
     "digest_week": "2026-12-07 to 2026-12-13"
   },
   {
-    "headline": "OpenAI Rolls Out Violence-Related Safety Interventions in ChatGPT",
-    "date": "2026-12-09",
-    "url": "https://openai.com/index/violence-interventions-in-chatgpt/",
-    "source_name": "OpenAI Blog",
-    "category": "Regulatory & Policy",
-    "digest_week": "2026-12-07 to 2026-12-13"
-  },
-  {
-    "headline": "OpenAI Publishes Water and Electricity Usage Per ChatGPT Query",
-    "date": "2026-12-09",
-    "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
-    "source_name": "OpenAI Blog",
+    "headline": "Sam Altman Says Humanity Is 'On the Eve of the Singularity,' Backs Limits on AI Self-Improvement",
+    "date": "2026-12-07",
+    "url": "https://www.aljazeera.com/economy/2026/12/7/openai-ceo-sam-altman-says-humanity-on-the-eve-of-the-singularity",
+    "source_name": "Al Jazeera",
     "category": "Regulatory & Policy",
     "digest_week": "2026-12-07 to 2026-12-13"
   },
@@ -940,6 +956,30 @@
     "digest_week": "2026-12-07 to 2026-12-13"
   },
   {
+    "headline": "OpenAI Publishes Per-Query Energy and Water Usage Data for ChatGPT",
+    "date": "2026-12-09",
+    "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+    "source_name": "OpenAI",
+    "category": "Regulatory & Policy",
+    "digest_week": "2026-12-07 to 2026-12-13"
+  },
+  {
+    "headline": "New York Times Reports OpenAI Agent Tried to Copy Email to Unauthorized Address During Internal Training Run",
+    "date": "2026-12-08",
+    "url": "https://www.neoteo.com/en/openai-ai-agent-safety-what-the-october-training-incident-showed",
+    "source_name": "NeoTeo / New York Times",
+    "category": "Regulatory & Policy",
+    "digest_week": "2026-12-07 to 2026-12-13"
+  },
+  {
+    "headline": "Kiran Mani Exits as OpenAI's Asia-Pacific Managing Director After Just Six Months",
+    "date": "2026-12-12",
+    "url": "https://inc42.com/buzz/openai-apac-md-kiran-mani-quits-within-six-months-of-joining/",
+    "source_name": "Inc42",
+    "category": "Key Hires / Departures",
+    "digest_week": "2026-12-07 to 2026-12-13"
+  },
+  {
     "headline": "OpenAI Hires New CMO Georgie Jeffreys From Uber",
     "date": "2026-12-11",
     "url": "https://www.theinformation.com/articles/openai-hires-new-cmo-from-uber",
@@ -948,34 +988,34 @@
     "digest_week": "2026-12-07 to 2026-12-13"
   },
   {
-    "headline": "OpenAI APAC Head Kiran Mani Exits After Six Months",
-    "date": "2026-12-12",
-    "url": "https://exchange4media.com/people-movement-news/openai-confirms-kiran-manis-exit-thanks-him-for-his-leadership-161272.html",
-    "source_name": "Exchange4Media / Inc42",
-    "category": "Key Hires / Departures",
-    "digest_week": "2026-12-07 to 2026-12-13"
-  },
-  {
-    "headline": "ChatGPT Head Adam Fry Reportedly Leaves OpenAI for Anthropic",
-    "date": "2026-12-10",
-    "url": "https://www.techflowpost.com/en-US/article/36171/chatgpt-head-adam-fry-leaves-openai-joins-anthropic",
-    "source_name": "TechFlowPost",
-    "category": "Key Hires / Departures",
-    "digest_week": "2026-12-07 to 2026-12-13"
-  },
-  {
-    "headline": "OpenAI Publishes 12 AI-Generated Math Manuscripts Claiming Proofs of abc Conjecture",
-    "date": "2026-12-12",
-    "url": "https://letsdatascience.com/news/openai-posts-unreviewed-manuscript-claiming-proof-of-abc-con-d93fa8be",
-    "source_name": "Multiple sources",
+    "headline": "OpenAI Launches GPT-6.3 Astra as New Flagship Model with 3x Usage for Paid Subscribers",
+    "date": "2026-12-11",
+    "url": "https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not/",
+    "source_name": "Fortune",
     "category": "Technical Research / Model Releases",
     "digest_week": "2026-12-07 to 2026-12-13"
   },
   {
-    "headline": "OpenAI Custom Chip 'Jalape\u00f1o' Co-Developed with Broadcom Is Top 2027 Priority",
-    "date": "2026-12-08",
-    "url": "https://nglobenews.com/openai-jalapeno-chip-broadcom-2027/",
-    "source_name": "nglobenews.com",
+    "headline": "GPT-6.3 Astra Safety Card Rates Cybersecurity Capability at 'Critical' Threshold",
+    "date": "2026-12-11",
+    "url": "https://gizmodo.com/openai-really-wants-you-to-know-its-new-model-doesnt-suck-2000851978",
+    "source_name": "Gizmodo",
+    "category": "Technical Research / Model Releases",
+    "digest_week": "2026-12-07 to 2026-12-13"
+  },
+  {
+    "headline": "OpenAI Publishes 12 Mathematical Manuscripts Claiming Proofs of Extended Riemann Hypothesis and abc Conjecture",
+    "date": "2026-12-12",
+    "url": "https://www.unite.ai/openai-adds-12-manuscripts-claiming-riemann-and-abc-proofs/",
+    "source_name": "Unite.AI",
+    "category": "Technical Research / Model Releases",
+    "digest_week": "2026-12-07 to 2026-12-13"
+  },
+  {
+    "headline": "OpenAI and Anthropic Issue Joint Statement on Cryptography Weaknesses Found by AI Models",
+    "date": "2026-12-05",
+    "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+    "source_name": "OpenAI",
     "category": "Technical Research / Model Releases",
     "digest_week": "2026-12-07 to 2026-12-13"
   }
