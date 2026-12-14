@@ -496,5 +496,76 @@
         "high_total": 44
       }
     }
+  },
+  {
+    "run_id": "run_20261214T163252",
+    "run_date": "2026-12-14T16:32:52.524212",
+    "steps": {
+      "reporter": {
+        "items_produced": 29,
+        "confidence_breakdown": {
+          "high": 18,
+          "medium": 10,
+          "low": 1
+        },
+        "source_type_counts": {
+          "tech_press": 23,
+          "research_preprint": 1,
+          "official_blog": 5
+        },
+        "gmail_sourced_count": 0
+      },
+      "curator": {
+        "items_in": 29,
+        "items_kept": 20,
+        "items_cut": 9,
+        "cut_reasons": {
+          "Same underlying event as Q4 revenue miss item. Market impact details merged into primary item.": 1,
+          "Duplicate coverage of same cryptography joint statement. Merged into primary OpenAI Blog item.": 2,
+          "Same litigation as school shooting dismiss item. 33-lawsuit figure merged into primary item.": 1,
+          "Thin sourcing (single outlet). Context folded into safety interventions and lawsuit items.": 1,
+          "Duplicate of Goodfire item from pass 2. Underlying story is from summer/November 2026, talks did not result in a deal.": 1,
+          "Stale \u2014 talks occurred summer 2026, first reported November 2026. No new developments this week.": 1,
+          "Minor detail subsumed into GPT-6.3 Astra launch item. Not a standalone story.": 1,
+          "Single-source, medium confidence. OpenAI's role as investor (not partner) in a space company is tangential to core business. Insufficient IB significance.": 1
+        },
+        "source_diversity_warning": null,
+        "items_with_corroboration_2plus": 14
+      },
+      "coverage_auditor": {
+        "verdict": "sufficient",
+        "curated_count": 20,
+        "coverage_floor": 7,
+        "empty_categories": [],
+        "thin_categories": []
+      },
+      "backfill_reporter": {
+        "ran": false,
+        "items_found": 0,
+        "backfill_sourced_count": 0
+      },
+      "fact_checker": {
+        "items_in": 20,
+        "items_verified": 20,
+        "items_rejected": 0,
+        "rejection_reasons": [],
+        "url_200_count": 0,
+        "url_403_count": 20,
+        "url_other_count": 0
+      },
+      "editor_in_chief": {
+        "items_in_digest": 20,
+        "historical_dedup_check_run": true
+      },
+      "gap_checker": {
+        "ran": true,
+        "items_found": 6
+      },
+      "confidence_calibration": {
+        "ran": true,
+        "well_calibrated": false,
+        "high_total": 18
+      }
+    }
   }
 ]

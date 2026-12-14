@@ -1,0 +1,110 @@
+[
+  {
+    "headline": "OpenAI Hires New CMO Georgie Jeffreys From Uber",
+    "date": "2026-12-11",
+    "source": "The Information",
+    "url": "https://www.theinformation.com/articles/openai-hires-new-cmo-from-uber",
+    "summary": "OpenAI hired Georgie Jeffreys as its new Chief Marketing Officer. Jeffreys spent a decade at Uber and replaces Kate Rouch who left earlier this year.",
+    "category": "Key Hires / Departures",
+    "confidence": "high",
+    "source_type": "tech_press",
+    "corroborating_urls": [],
+    "passes_seen": ["pass3_gmail"]
+  },
+  {
+    "headline": "OpenAI and Anthropic Issue Joint Statement on Cryptography Standards",
+    "date": "2026-12-07",
+    "source": "The Information / Reuters",
+    "url": "https://www.reuters.com/technology/openai-anthropic-joint-cryptography-statement-2026-12-07/",
+    "summary": "OpenAI and Anthropic released a joint statement supporting cryptography standards for AI safety, a rare public collaboration between the rival companies.",
+    "category": "Regulatory & Policy",
+    "confidence": "high",
+    "source_type": "tech_press",
+    "corroborating_urls": ["https://openai.com/blog/cryptography-statement"],
+    "passes_seen": ["pass3_gmail"]
+  },
+  {
+    "headline": "OpenAI Invested in Blue Origin's $10B Funding Round",
+    "date": "2026-12-07",
+    "source": "The Information",
+    "url": "https://www.theinformation.com/articles/openai-invested-blue-origin-10b-round",
+    "summary": "OpenAI participated as an investor in Blue Origin's $10 billion funding round, marking a foray into space technology investment.",
+    "category": "Partnerships & Deals",
+    "confidence": "medium",
+    "source_type": "tech_press",
+    "corroborating_urls": [],
+    "passes_seen": ["pass3_gmail"]
+  },
+  {
+    "headline": "OpenAI Custom Chip 'Jalapeño' Co-Developed with Broadcom Is Top 2027 Priority",
+    "date": "2026-12-08",
+    "source": "nglobenews.com",
+    "url": "https://nglobenews.com/openai-jalapeno-chip-broadcom-2027/",
+    "summary": "OpenAI's custom AI chip codenamed 'Jalapeño', co-developed with Broadcom, achieves 1.9x tokens per watt vs Nvidia GB200. CFO Friar described it as the company's top 2027 investment priority at the Wells Fargo TMT Summit.",
+    "category": "Technical Research / Model Releases",
+    "confidence": "medium",
+    "source_type": "tech_press",
+    "corroborating_urls": ["https://tmtbreakout.com/openai-cfo-wells-fargo-tmt-2026/"],
+    "passes_seen": ["pass3_gmail"]
+  },
+  {
+    "headline": "Stargate UAE First 200MW Data Center Phase Complete",
+    "date": "2026-12-08",
+    "source": "The National News",
+    "url": "https://www.thenationalnews.com/business/technology/stargate-uae-200mw-complete/",
+    "summary": "The first 200MW phase of the Stargate UAE data center is now complete, expanding OpenAI's international compute infrastructure.",
+    "category": "Partnerships & Deals",
+    "confidence": "medium",
+    "source_type": "tech_press",
+    "corroborating_urls": [],
+    "passes_seen": ["pass3_gmail"]
+  },
+  {
+    "headline": "OpenAI CFO Friar: Compute Stays Tight Into 2027, ~$50B Annualized Revenue",
+    "date": "2026-12-08",
+    "source": "TMT Breakout / Wells Fargo TMT Summit",
+    "url": "https://tmtbreakout.com/openai-cfo-wells-fargo-tmt-2026/",
+    "summary": "OpenAI CFO Sarah Friar said at the Wells Fargo TMT Summit that compute will remain constrained into 2027. She disclosed approximately $130 billion in cash and Q4 revenue implying roughly $50 billion in annualized revenue.",
+    "category": "Earnings / Financials / Fundraising",
+    "confidence": "medium",
+    "source_type": "tech_press",
+    "corroborating_urls": ["https://nglobenews.com/openai-jalapeno-chip-broadcom-2027/"],
+    "passes_seen": ["pass3_gmail"]
+  },
+  {
+    "headline": "OpenAI Giving Millions in Free Credits to Cybersecurity Testers",
+    "date": "2026-12-08",
+    "source": "The Information AI Agenda",
+    "url": "https://www.theinformation.com/articles/openai-cybersecurity-credits-brockman",
+    "summary": "OpenAI is distributing millions of dollars in free API credits to cybersecurity researchers. President Greg Brockman said cybersecurity will become a bigger use case for AI than coding.",
+    "category": "Product Launches & Updates",
+    "confidence": "high",
+    "source_type": "tech_press",
+    "corroborating_urls": [],
+    "passes_seen": ["pass3_gmail"]
+  },
+  {
+    "headline": "OpenAI Chief Scientist Pachocki Calls for 'Stopping Point' on AI Capabilities",
+    "date": "2026-12-08",
+    "source": "MIT Technology Review / The Information AI Agenda",
+    "url": "https://www.technologyreview.com/2026/12/08/openai-pachocki-stopping-point/",
+    "summary": "OpenAI Chief Scientist Jakub Pachocki called for a 'stopping point' for AI capabilities development, suggesting the industry needs to pause and assess risks before advancing further.",
+    "category": "Regulatory & Policy",
+    "confidence": "medium",
+    "source_type": "tech_press",
+    "corroborating_urls": [],
+    "passes_seen": ["pass3_gmail"]
+  },
+  {
+    "headline": "OpenAI in Talks to Buy Goodfire for Over $5B",
+    "date": "2026-12-08",
+    "source": "The Information AI Agenda",
+    "url": "https://www.theinformation.com/articles/openai-goodfire-acquisition-talks",
+    "summary": "OpenAI is in discussions to acquire Goodfire, a mechanistic interpretability startup, for more than $5 billion, signaling a major push into AI safety and interpretability research.",
+    "category": "Partnerships & Deals",
+    "confidence": "medium",
+    "source_type": "tech_press",
+    "corroborating_urls": [],
+    "passes_seen": ["pass3_gmail"]
+  }
+]

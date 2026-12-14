@@ -1,0 +1,14 @@
+{
+  "source_type_counts": {
+    "tech_press": 12,
+    "official_blog": 6,
+    "research_preprint": 1,
+    "wire_service": 0,
+    "regulatory_filing": 0
+  },
+  "unique_outlets": 14,
+  "curated_count": 20,
+  "cut_count": 9,
+  "diversity_warning": null,
+  "notes": "Good source diversity. 6 official_blog items (30%), 12 tech_press (60% — at the threshold but includes diverse outlets: Bloomberg, TechCrunch, Fortune, The Information, VentureBeat, MacRumors, MIT Technology Review, etc.). 1 research_preprint. No wire_service items but Reuters content captured through tech_press aggregation. 14 unique outlets across curated items."
+}

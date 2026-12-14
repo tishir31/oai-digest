@@ -1,0 +1,8 @@
+{
+  "status": "skipped",
+  "reason": "Vercel proxy (ai-map-cyan.vercel.app) blocked by cloud agent proxy network settings — HTTP 403",
+  "timestamp": "2026-12-14T16:30:00Z",
+  "items_checked": 20,
+  "gaps_found": [],
+  "note": "3-pass Reporter (web broad + web independent + Gmail) with Coverage Auditor provides baseline gap coverage. Manual review recommended."
+}

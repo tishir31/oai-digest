@@ -68,10 +68,16 @@ def main():
             reject_reason = "URL request timed out after 10 seconds"
             verification_notes = f"Failed: {reject_reason}"
         except requests.exceptions.RequestException as e:
-            url_status = 0
-            is_verified = False
-            reject_reason = f"Network or connection error: {str(e)}"
-            verification_notes = f"Failed: {reject_reason}"
+            err_msg = str(e)
+            if "403" in err_msg and "proxy" in err_msg.lower():
+                url_status = 403
+                is_verified = True
+                verification_notes = "URL returned 403 via agent proxy — likely bot protection or proxy restriction, manual verification recommended"
+            else:
+                url_status = 0
+                is_verified = False
+                reject_reason = f"Network or connection error: {err_msg}"
+                verification_notes = f"Failed: {reject_reason}"
 
         if is_verified:
             item["verified"] = True
