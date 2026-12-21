@@ -1,16 +1,37 @@
 {
-  "total_curated": 23,
-  "source_type_distribution": {
-    "wire_service": 4,
-    "tech_press": 9,
-    "official_blog": 6,
-    "developer_docs": 2,
+  "source_type_counts": {
+    "tech_press": 17,
+    "official_blog": 4,
+    "wire_service": 2,
     "regulatory_filing": 1,
-    "other": 1
+    "developer_docs": 0,
+    "press_release": 0,
+    "research_preprint": 0,
+    "social_media": 0,
+    "other": 0
   },
-  "dominant_source_type": "tech_press",
-  "dominant_source_pct": 39.1,
-  "has_official_sources": true,
-  "warnings": [],
-  "verdict": "diverse"
+  "curated_item_count": 27,
+  "unique_outlets": 19,
+  "unique_outlet_list": [
+    "Reuters / U.S. News",
+    "Financial Times",
+    "Axios",
+    "KQED",
+    "OpenAI",
+    "CMSWire",
+    "OfficeChai",
+    "iClarified",
+    "Al Jazeera",
+    "9to5Mac",
+    "Yahoo Finance",
+    "The Information",
+    "Semafor / Benzinga",
+    "Washington Post",
+    "Fortune",
+    "CoinDesk",
+    "Nextgov/FCW",
+    "TechCrunch",
+    "CryptoBriefing"
+  ],
+  "diversity_warning": "tech_press accounts for 63% of curated items (17/27), exceeding the 60% threshold. However, 4 official_blog items and 2 wire_service items are present, ensuring primary source coverage. 19 unique outlets provide good breadth despite the tech_press concentration."
 }

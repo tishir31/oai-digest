@@ -1,1 +1,61 @@
-[]
+[
+  {
+    "headline": "Oracle Completes Abilene Stargate Campus Ahead of Schedule; Cloud Revenue Up 146%",
+    "date": "2026-12-15",
+    "url": "https://www.theinformation.com/briefings/oracle-burned-24-4-billion-november-quarter-says-trend-will-reverse",
+    "source_name": "The Information",
+    "source_type": "tech_press",
+    "category": "Partnerships & Deals",
+    "raw_snippet": "Oracle reported Q2 FY27 results showing its gigawatt-scale Abilene TX data center campus, which OpenAI is using, was completed ahead of schedule. Cloud infrastructure revenue rose 146% to $10 billion. Oracle signed $42 billion in new contracts with Google, Meta and others, though backlog fell to $638 billion from $664 billion after canceling some contracts tied to new China export rules.",
+    "confidence": "high",
+    "gmail_sourced": true,
+    "passes_seen": [
+      3
+    ],
+    "curated": true,
+    "rank_within_category": 3,
+    "staleness_flag": false,
+    "corroboration_count": 2,
+    "corroborating_urls": [
+      "https://www.cryptobriefing.com/oracle-openai-take-or-pay-contracts"
+    ],
+    "curator_notes": "OpenAI's Stargate infrastructure delivered ahead of schedule. Take-or-pay contract structure disclosed. Clustered with Oracle CFO take-or-pay comments.",
+    "verified": true,
+    "url_status": "proxy_blocked",
+    "freshness_status": "new",
+    "historical_match": null,
+    "verification_notes": "URL verification skipped \u2014 cloud environment proxy blocks outbound HTTP from Python requests. URL was found via web search and is presumed valid. Manual verification recommended.",
+    "post_check_failed": true,
+    "post_check_reason": "Staleness signals: Contains 'completes'; Contains 'completed'",
+    "rejection_reason": "Post-check: likely continuation of older story. Contains 'completes'; Contains 'completed'"
+  },
+  {
+    "headline": "Axios Reports AI Safety 'Brain Drain' Across OpenAI, Anthropic, and Google",
+    "date": "2026-12-19",
+    "url": "https://www.axios.com/2026/12/19/ai-chernobyl-inside-the-ai-safety-brain-drain",
+    "source_name": "Axios",
+    "source_type": "tech_press",
+    "category": "Key Hires / Departures",
+    "raw_snippet": "Axios reported on December 19 that about two dozen senior safety leaders have left top U.S. AI companies since June 2026, with 10 citing explicit safety or governance concerns and 3 OpenAI staffers fired in disputed terminations. OpenAI said the firings were for mishandling sensitive information. The report frames the departures as a systemic 'brain drain' undermining safety culture across the industry. OpenAI has since moved safety teams back under research chief Mark Chen.",
+    "confidence": "high",
+    "gmail_sourced": false,
+    "passes_seen": [
+      1,
+      2
+    ],
+    "curated": true,
+    "rank_within_category": 1,
+    "staleness_flag": false,
+    "corroboration_count": 1,
+    "corroborating_urls": [],
+    "curator_notes": "Systemic safety talent loss. 3 OpenAI staffers fired in disputed terminations. Governance risk signal.",
+    "verified": true,
+    "url_status": "proxy_blocked",
+    "freshness_status": "new",
+    "historical_match": null,
+    "verification_notes": "URL verification skipped \u2014 cloud environment proxy blocks outbound HTTP from Python requests. URL was found via web search and is presumed valid. Manual verification recommended.",
+    "post_check_failed": true,
+    "post_check_reason": "Staleness signals: Origin date reference: 'since june'",
+    "rejection_reason": "Post-check: likely continuation of older story. Origin date reference: 'since june'"
+  }
+]

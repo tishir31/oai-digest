@@ -496,5 +496,92 @@
         "high_total": 44
       }
     }
+  },
+  {
+    "run_id": "run_20261221T163122",
+    "run_date": "2026-12-21T16:31:22.621109",
+    "steps": {
+      "reporter": {
+        "items_produced": 45,
+        "confidence_breakdown": {
+          "high": 34,
+          "medium": 11,
+          "low": 0
+        },
+        "source_type_counts": {
+          "wire_service": 5,
+          "tech_press": 33,
+          "official_blog": 5,
+          "regulatory_filing": 1,
+          "developer_docs": 1
+        },
+        "gmail_sourced_count": 14
+      },
+      "curator": {
+        "items_in": 45,
+        "items_kept": 27,
+        "items_cut": 18,
+        "cut_reasons": {
+          "Clustering duplicate: same event as Reuters/U.S. News EIM1 coverage, less authoritative source": 1,
+          "Clustering duplicate: same event as OpenAI official GPT-Live-1.2 blog post": 1,
+          "Clustering duplicate: same study as OfficeChai coverage, less prominent outlet": 1,
+          "Clustering duplicate: same lawsuit as Al Jazeera coverage": 1,
+          "Clustering duplicate: same lawsuit as Washington Post coverage, less detailed": 1,
+          "Clustering duplicate: same lawsuit as Washington Post coverage": 1,
+          "Clustering duplicate: same funding round story as CoinDesk/Fortune version which has more detail": 1,
+          "Clustering duplicate: same proposal as Nextgov/FCW coverage": 1,
+          "Clustering duplicate: same launch as TechCrunch Skydive coverage": 2,
+          "Clustering duplicate: same GPT-6.3 Astra story as Scale AI benchmark version which has quantitative data": 1,
+          "Minor infrastructure detail: pipeline delay is about Energy Transfer, tangentially related to OpenAI via Stargate initiative": 1,
+          "Clustered with Oracle Abilene campus completion story as corroborating detail": 1,
+          "Multi-company story \u2014 primarily about Anthropic, OpenAI, and Meta joint action, not specifically about OpenAI the company. Meduza note suggests limited real-world impact.": 1,
+          "Minor feature update \u2014 incremental Dotmail expansion, low IB relevance": 1,
+          "ESG corporate communications \u2014 incremental transparency report, low standalone news value for IB digest": 1,
+          "Trivially minor UI change \u2014 tab consolidation with no meaningful business or strategic impact": 1,
+          "Related to Beal's conjecture research program \u2014 same week math capability showcase. Low standalone value without peer review.": 1
+        },
+        "source_diversity_warning": "tech_press accounts for 63% of curated items (17/27), exceeding the 60% threshold. However, 4 official_blog items and 2 wire_service items are present, ensuring primary source coverage. 19 unique outlets provide good breadth despite the tech_press concentration.",
+        "items_with_corroboration_2plus": 10
+      },
+      "coverage_auditor": {
+        "verdict": "sufficient",
+        "curated_count": 27,
+        "coverage_floor": 7,
+        "empty_categories": [],
+        "thin_categories": [
+          "Key Hires / Departures"
+        ]
+      },
+      "backfill_reporter": {
+        "ran": false,
+        "items_found": 0,
+        "backfill_sourced_count": 0
+      },
+      "fact_checker": {
+        "items_in": 27,
+        "items_verified": 25,
+        "items_rejected": 2,
+        "rejection_reasons": [
+          "Post-check: likely continuation of older story. Contains 'completes'; Contains 'completed'",
+          "Post-check: likely continuation of older story. Origin date reference: 'since june'"
+        ],
+        "url_200_count": 0,
+        "url_403_count": 0,
+        "url_other_count": 25
+      },
+      "editor_in_chief": {
+        "items_in_digest": 25,
+        "historical_dedup_check_run": true
+      },
+      "gap_checker": {
+        "ran": true,
+        "items_found": 0
+      },
+      "confidence_calibration": {
+        "ran": true,
+        "well_calibrated": true,
+        "high_total": 34
+      }
+    }
   }
 ]

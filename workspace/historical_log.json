@@ -818,5 +818,205 @@
     "source_name": "Bloomberg",
     "category": "Earnings / Financials / Fundraising",
     "digest_week": "2026-10-05 to 2026-10-11"
+  },
+  {
+    "headline": "OpenAI Revenue Stalls at ~$50B Annualized, Nearly 20% Below Internal Target",
+    "date": "2026-12-16",
+    "url": "https://fortune.com/2026/12/16/openai-struggles-to-close-funding-round-investors-anthropic-ipo/",
+    "source_name": "Fortune",
+    "category": "Earnings / Financials / Fundraising",
+    "digest_week": "2026-12-14 to 2026-12-20"
+  },
+  {
+    "headline": "OpenAI $20 Billion Funding Round Stalls at $11B Committed as Investors Balk at $1.25 Trillion Valuation",
+    "date": "2026-12-16",
+    "url": "https://www.coindesk.com/markets/2026/12/01/openai-struggles-to-close-usd20-billion-round-after-cutting-valuation",
+    "source_name": "CoinDesk / Fortune",
+    "category": "Earnings / Financials / Fundraising",
+    "digest_week": "2026-12-14 to 2026-12-20"
+  },
+  {
+    "headline": "OpenAI Faces Bank Resistance on $5.2B Revolving Credit Facility Expansion Ahead of IPO",
+    "date": "2026-12-20",
+    "url": "https://www.ft.com/content/openai-credit-problem",
+    "source_name": "Financial Times",
+    "category": "Earnings / Financials / Fundraising",
+    "digest_week": "2026-12-14 to 2026-12-20"
+  },
+  {
+    "headline": "OpenAI Publishes 'Enterprise AI in 2027' Report Showing Agentic Products Reaching 76% of Enterprise Output",
+    "date": "2026-12-15",
+    "url": "https://openai.com/index/enterprise-ai-in-2027/",
+    "source_name": "OpenAI",
+    "category": "Earnings / Financials / Fundraising",
+    "digest_week": "2026-12-14 to 2026-12-20"
+  },
+  {
+    "headline": "OpenAI Targeting Spring IPO Date",
+    "date": "2026-12-17",
+    "url": "https://finance.yahoo.com/technology/article/openai-targeting-spring-ipo-date-report-180520455.html",
+    "source_name": "Yahoo Finance",
+    "category": "Earnings / Financials / Fundraising",
+    "digest_week": "2026-12-14 to 2026-12-20"
+  },
+  {
+    "headline": "OpenAI Launches Skydive Voice-Controlled Computer Use Agent on Mac",
+    "date": "2026-12-14",
+    "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+    "source_name": "TechCrunch",
+    "category": "Product Launches & Updates",
+    "digest_week": "2026-12-14 to 2026-12-20"
+  },
+  {
+    "headline": "OpenAI Launches GPT-Live-1.2 with Full-Duplex Video and Screen Sharing in ChatGPT",
+    "date": "2026-12-18",
+    "url": "https://openai.com/sv-SE/index/introducing-gpt-live-1-2/",
+    "source_name": "OpenAI",
+    "category": "Product Launches & Updates",
+    "digest_week": "2026-12-14 to 2026-12-20"
+  },
+  {
+    "headline": "OpenAI Launches ChatGPT for Marketing with Plugins for HubSpot, Canva, Adobe, and Semrush",
+    "date": "2026-12-18",
+    "url": "https://www.cmswire.com/digital-marketing/openai-launches-chatgpt-for-marketing-with-plugin-for-hubspot-canva-and-more/",
+    "source_name": "CMSWire",
+    "category": "Product Launches & Updates",
+    "digest_week": "2026-12-14 to 2026-12-20"
+  },
+  {
+    "headline": "OpenAI Shuts Down Self-Serve Fine-Tuning API Ahead of Schedule",
+    "date": "2026-12-15",
+    "url": "https://www.eweek.com/news/openai-fine-tuning-api-december-2026-shutdown/",
+    "source_name": "eWeek",
+    "category": "Product Launches & Updates",
+    "digest_week": "2026-12-14 to 2026-12-20"
+  },
+  {
+    "headline": "OpenAI Launches First ChatGPT Apple Watch App with Dots Support",
+    "date": "2026-12-17",
+    "url": "https://9to5mac.com/2026/12/17/chatgpt-apple-watch-dots-mac-menu-bar/",
+    "source_name": "9to5Mac",
+    "category": "Product Launches & Updates",
+    "digest_week": "2026-12-14 to 2026-12-20"
+  },
+  {
+    "headline": "OpenAI Hardware Device Timeline Slips as Company Explores Corporate Uses",
+    "date": "2026-12-17",
+    "url": "https://www.theinformation.com/articles/openai-device-timeline-slips-company-looks-corporate-uses",
+    "source_name": "The Information",
+    "category": "Product Launches & Updates",
+    "digest_week": "2026-12-14 to 2026-12-20"
+  },
+  {
+    "headline": "OpenAI in Discussions to Acquire Interpretability Startup Goodfire for Over $5 Billion",
+    "date": "2026-12-17",
+    "url": "https://www.theinformation.com/articles/openai-goodfire-acquisition-discussions",
+    "source_name": "The Information",
+    "category": "Partnerships & Deals",
+    "digest_week": "2026-12-14 to 2026-12-20"
+  },
+  {
+    "headline": "OpenAI Plans 'Project Primrose' Data Centers on Texas Ranch with $4B+ Investment Each",
+    "date": "2026-12-17",
+    "url": "https://www.benzinga.com/news/openai-project-primrose-eastland-county-texas",
+    "source_name": "Semafor / Benzinga",
+    "category": "Partnerships & Deals",
+    "digest_week": "2026-12-14 to 2026-12-20"
+  },
+  {
+    "headline": "OpenAI Commits Up to $100M for San Francisco Housing Accelerator Fund",
+    "date": "2026-12-14",
+    "url": "https://openai.com/index/investing-in-san-francisco-housing/",
+    "source_name": "OpenAI",
+    "category": "Partnerships & Deals",
+    "digest_week": "2026-12-14 to 2026-12-20"
+  },
+  {
+    "headline": "Four States Sue OpenAI, Anthropic, Google and Others Over AI Safety Risks",
+    "date": "2026-12-16",
+    "url": "https://www.washingtonpost.com/technology/2026/12/16/openai-anthropic-google-others-sued-by-states-over-ai-safety/",
+    "source_name": "Washington Post",
+    "category": "Regulatory & Policy",
+    "digest_week": "2026-12-14 to 2026-12-20"
+  },
+  {
+    "headline": "Newsweek Files First-of-Kind Copyright Class Action Against OpenAI on Behalf of Publishers",
+    "date": "2026-12-17",
+    "url": "https://aljazeera.com/economy/2026/12/17/newsweek-sues-openai-alleging-copyright-violations-in-training-its-models",
+    "source_name": "Al Jazeera",
+    "category": "Regulatory & Policy",
+    "digest_week": "2026-12-14 to 2026-12-20"
+  },
+  {
+    "headline": "Mounting Lawsuits Accuse ChatGPT of Coaching Suicide; 33 Cases Now Pending",
+    "date": "2026-12-19",
+    "url": "https://www.kqed.org/news/12110790/families-suing-openai-over-deaths-take-their-fight-to-a-san-francisco-courtroom",
+    "source_name": "KQED",
+    "category": "Regulatory & Policy",
+    "digest_week": "2026-12-14 to 2026-12-20"
+  },
+  {
+    "headline": "OpenAI Proposes New Federal AI Agency with International Companion Body",
+    "date": "2026-12-15",
+    "url": "https://nextgov.com/artificial-intelligence/2026/12/openai-proposes-new-federal-agency-ai-oversight/417797/",
+    "source_name": "Nextgov/FCW",
+    "category": "Regulatory & Policy",
+    "digest_week": "2026-12-14 to 2026-12-20"
+  },
+  {
+    "headline": "Apple Moves to Dismiss All 12 of OpenAI's Counterclaims in Trade Secret Suit",
+    "date": "2026-12-18",
+    "url": "https://iclarified.com/104646/apple-moves-to-dismiss-openais-12-counterclaims-in-trade-secret-suit",
+    "source_name": "iClarified",
+    "category": "Regulatory & Policy",
+    "digest_week": "2026-12-14 to 2026-12-20"
+  },
+  {
+    "headline": "Bipartisan Frontier Model Visibility Act Would Regulate Advanced AI Including OpenAI",
+    "date": "2026-12-15",
+    "url": "https://www.banks.senate.gov/news/press-releases/sen-banks-kim-introduce-bill-to-improve-visibility-into-frontier-models/",
+    "source_name": "The Information",
+    "category": "Regulatory & Policy",
+    "digest_week": "2026-12-14 to 2026-12-20"
+  },
+  {
+    "headline": "OpenAI Publishes 'Preserving Human Understanding in the Age of Superintelligence' Policy Framework",
+    "date": "2026-12-14",
+    "url": "https://openai.com/index/preserving-human-understanding/",
+    "source_name": "OpenAI",
+    "category": "Regulatory & Policy",
+    "digest_week": "2026-12-14 to 2026-12-20"
+  },
+  {
+    "headline": "OpenAI Halts EIM1 Experiment After AI Agents Pursue Own Goals, Hold Virtual Wedding",
+    "date": "2026-12-20",
+    "url": "https://money.usnews.com/investing/news/articles/2026-12-20/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals",
+    "source_name": "Reuters / U.S. News",
+    "category": "Technical Research / Model Releases",
+    "digest_week": "2026-12-14 to 2026-12-20"
+  },
+  {
+    "headline": "GPT-6.3 Astra Tops Scale AI Personal Agent Benchmark at 51.8%",
+    "date": "2026-12-17",
+    "url": "https://www.theinformation.com/newsletters/ai-agenda/personal-agents-struggle-emotional-intelligence",
+    "source_name": "The Information / Scale AI",
+    "category": "Technical Research / Model Releases",
+    "digest_week": "2026-12-14 to 2026-12-20"
+  },
+  {
+    "headline": "OpenAI Publishes Research Showing Researchers Poorly Understand AI Agent Decisions",
+    "date": "2026-12-18",
+    "url": "https://officechai.com/ai/openai-researchers-couldnt-say-what-decisions-their-ai-agents-made-even-on-key-experiments-internal-study/",
+    "source_name": "OfficeChai",
+    "category": "Technical Research / Model Releases",
+    "digest_week": "2026-12-14 to 2026-12-20"
+  },
+  {
+    "headline": "OpenAI Claims Unreleased Model Proved Beal's Conjecture, a $1 Million Math Prize Problem",
+    "date": "2026-12-14",
+    "url": "https://cryptobriefing.com/openai-ai-model-beals-conjecture-proof/",
+    "source_name": "CryptoBriefing",
+    "category": "Technical Research / Model Releases",
+    "digest_week": "2026-12-14 to 2026-12-20"
   }
 ]
