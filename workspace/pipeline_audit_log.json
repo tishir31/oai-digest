@@ -496,5 +496,102 @@
         "high_total": 44
       }
     }
+  },
+  {
+    "run_id": "run_20261228T163240",
+    "run_date": "2026-12-28T16:32:40.526525",
+    "steps": {
+      "reporter": {
+        "items_produced": 27,
+        "confidence_breakdown": {
+          "high": 18,
+          "medium": 9,
+          "low": 0
+        },
+        "source_type_counts": {
+          "tech_press": 16,
+          "official_blog": 6,
+          "wire_service": 4,
+          "research_preprint": 1
+        },
+        "gmail_sourced_count": 8
+      },
+      "curator": {
+        "items_in": 27,
+        "items_kept": 17,
+        "items_cut": 10,
+        "cut_reasons": {
+          "Duplicate of FedScoop coverage. Merged as corroborating source.": 1,
+          "Merged into FedScoop federal agency story as corroborating source.": 1,
+          "Duplicate of OpenAI EIM-1 report. Merged as corroborating source.": 1,
+          "Duplicate. Resumption noted in primary EIM-1 item.": 1,
+          "Duplicate of OpenAI blog Voyager coverage. Merged as corroborating source.": 1,
+          "Duplicate of OpenAI blog GPT-6.2 Cyber coverage. Merged as corroborating source.": 1,
+          "Duplicate of OpenAI blog Safety Cases coverage. Merged as corroborating source.": 1,
+          "Industry-wide policy, not specifically about OpenAI. Only tangential supply chain impact.": 1,
+          "Outside target week (Dec 4). Nearly three weeks old.": 1,
+          "Outside target week (Dec 4). Three weeks old.": 1
+        },
+        "source_diversity_warning": null,
+        "items_with_corroboration_2plus": 5
+      },
+      "coverage_auditor": {
+        "verdict": "sufficient",
+        "curated_count": 17,
+        "coverage_floor": 7,
+        "empty_categories": [],
+        "thin_categories": [
+          "Partnerships & Deals",
+          "Key Hires / Departures"
+        ]
+      },
+      "backfill_reporter": {
+        "ran": false,
+        "items_found": 0,
+        "backfill_sourced_count": 0
+      },
+      "fact_checker": {
+        "items_in": 17,
+        "items_verified": 15,
+        "items_rejected": 19,
+        "rejection_reasons": [
+          "Network or connection error: HTTPSConnectionPool(host='www.bloomberg.com', port=443): Max retries exceeded with url: /news/features/2026-12-25/masayoshi-son-s-500-billion-ohio-data-center-bet-tested-by-sb-energy-ipo-pause (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)')))",
+          "Network or connection error: HTTPSConnectionPool(host='www.ft.com', port=443): Max retries exceeded with url: /content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)')))",
+          "Network or connection error: HTTPSConnectionPool(host='openai.com', port=443): Max retries exceeded with url: /index/voyager/ (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)')))",
+          "Network or connection error: HTTPSConnectionPool(host='www.theinformation.com', port=443): Max retries exceeded with url: /articles/openai-goodfire-acquisition-talks (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)')))",
+          "Network or connection error: HTTPSConnectionPool(host='fedscoop.com', port=443): Max retries exceeded with url: /openai-proposes-federal-ai-regulatory-agency-with-international-companion/ (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)')))",
+          "Network or connection error: HTTPSConnectionPool(host='openai.com', port=443): Max retries exceeded with url: /index/openai-safety-cases-update/ (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)')))",
+          "Network or connection error: HTTPSConnectionPool(host='openai.com', port=443): Max retries exceeded with url: /index/surprising-agent-behavior-in-eim1/ (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)')))",
+          "Network or connection error: HTTPSConnectionPool(host='openai.com', port=443): Max retries exceeded with url: /index/introducing-gpt-6-2-cyber/ (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)')))",
+          "Network or connection error: HTTPSConnectionPool(host='openai.com', port=443): Max retries exceeded with url: /index/gpt-ada-physics/ (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)')))",
+          "Network or connection error: HTTPSConnectionPool(host='www.theinformation.com', port=443): Max retries exceeded with url: /articles/openai-device-bet-risks-becoming-costly-distraction (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)')))",
+          "Network or connection error: HTTPSConnectionPool(host='www.reuters.com', port=443): Max retries exceeded with url: /technology/us-senator-warns-openai-meta-google-spaceX-whistleblower-retaliation-2026-12-23/ (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)')))",
+          "Network or connection error: HTTPSConnectionPool(host='www.tomshardware.com', port=443): Max retries exceeded with url: /tech-industry/artificial-intelligence/openai-hit-with-sweeping-probe-from-massive-coalition-of-42-us-state-attorneys-general-just-days-after-reported-ipo-filing-subpoena-targets-chatgpt-makers-ads-data-practices-handling-of-minors-model-sycophancy-and-safety-policies (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)')))",
+          "Network or connection error: HTTPSConnectionPool(host='www.wsj.com', port=443): Max retries exceeded with url: /tech/ai/openai-safety-teams-mark-chen (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)')))",
+          "Network or connection error: HTTPSConnectionPool(host='openai.com', port=443): Max retries exceeded with url: /index/gpt-live-1-2 (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)')))",
+          "Network or connection error: HTTPSConnectionPool(host='www.thewrap.com', port=443): Max retries exceeded with url: /industry-news/public-policy-legal/newsweek-sues-openai-copyright-class-action-publishers/ (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)')))",
+          "Network or connection error: HTTPSConnectionPool(host='opb.org', port=443): Max retries exceeded with url: /article/2026/12/16/states-sue-openai-meta-anthropic-and-chinese-ai-firms-over-safety (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)')))",
+          "Network or connection error: HTTPSConnectionPool(host='openai.com', port=443): Max retries exceeded with url: /research/codex-agent-decisions (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)')))",
+          "Post-check: likely continuation of older story. Contains 'as expected'",
+          "Post-check: likely continuation of older story. Origin date reference: 'since february'"
+        ],
+        "url_200_count": 0,
+        "url_403_count": 0,
+        "url_other_count": 15
+      },
+      "editor_in_chief": {
+        "items_in_digest": 15,
+        "historical_dedup_check_run": true
+      },
+      "gap_checker": {
+        "ran": true,
+        "items_found": 0
+      },
+      "confidence_calibration": {
+        "ran": true,
+        "well_calibrated": true,
+        "high_total": 18
+      }
+    }
   }
 ]

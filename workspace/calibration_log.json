@@ -142,5 +142,29 @@
       }
     },
     "well_calibrated": true
+  },
+  {
+    "run_date": "2026-12-28T16:32:40.486819",
+    "raw_count": 27,
+    "curated_count": 17,
+    "verified_count": 15,
+    "confidence_stats": {
+      "high": {
+        "total": 18,
+        "survived_curation": 9,
+        "survived_verification": 8
+      },
+      "medium": {
+        "total": 9,
+        "survived_curation": 5,
+        "survived_verification": 4
+      },
+      "low": {
+        "total": 0,
+        "survived_curation": 0,
+        "survived_verification": 0
+      }
+    },
+    "well_calibrated": true
   }
 ]

@@ -1,16 +1,14 @@
 {
-  "total_curated": 23,
-  "source_type_distribution": {
-    "wire_service": 4,
-    "tech_press": 9,
+  "source_type_counts": {
     "official_blog": 6,
-    "developer_docs": 2,
-    "regulatory_filing": 1,
-    "other": 1
+    "tech_press": 8,
+    "wire_service": 2,
+    "research_preprint": 1
   },
-  "dominant_source_type": "tech_press",
-  "dominant_source_pct": 39.1,
-  "has_official_sources": true,
-  "warnings": [],
-  "verdict": "diverse"
+  "unique_outlets": 10,
+  "outlet_list": ["OpenAI", "Bloomberg", "Financial Times", "The Information", "FedScoop", "Reuters", "Tom's Hardware", "Wall Street Journal", "The Wrap", "OPB / NPR"],
+  "diversity_warning": null,
+  "curated_item_count": 17,
+  "cut_item_count": 10,
+  "notes": "Good source diversity. 6 official blog sources, 8 tech press, 2 wire services, 1 research preprint. 10 distinct outlets across 17 curated items. No single source_type exceeds 60%. Official sources well-represented."
 }
